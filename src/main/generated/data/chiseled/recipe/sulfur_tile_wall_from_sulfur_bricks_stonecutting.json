@@ -1,7 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "ingredient": "minecraft:sulfur_bricks",
-  "result": {
-    "id": "chiseled:sulfur_tile_wall"
-  }
-}

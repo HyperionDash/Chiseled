@@ -19,9 +19,6 @@
 		"main": [
 			"net.hyper.chiseled.Chiseled"
 		],
-		"modmenu": [
-			"net.hyper.chiseled.config.ChiseledModMenu"
-		],
 		"fabric-datagen": [
 			"net.hyper.chiseled.ChiseledDataGenerator"
 		]
@@ -30,17 +27,9 @@
 		"chiseled.mixins.json"
 	],
 	"depends": {
-		"fabricloader": "*",
-		"minecraft": ">=26.3",
+		"fabricloader": ">=0.20.1",
+		"minecraft": ">=26.4",
 		"java": ">=25",
-		"fabric-api": "*",
-		"silliestlib": "*"
-	},
-	"custom": {
-		"modmenu": {
-			"links": {
-				"modmenu.discord": "https://discord.com/invite/5Tmsw388ah"
-			}
-		}
+		"fabric-api": "*"
 	}
 }

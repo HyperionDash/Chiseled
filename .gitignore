@@ -28,6 +28,10 @@ bin/
 
 *.DS_Store
 
+# fabric
+
+run/
+
 # java
 
 hs_err_*.log
@@ -35,4 +39,3 @@ replay_*.log
 *.hprof
 *.jfr
 /src/main/generated/.cache/
-/run/

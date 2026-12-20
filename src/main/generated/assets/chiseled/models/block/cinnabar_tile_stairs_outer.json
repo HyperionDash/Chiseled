@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/outer_stairs",
-  "textures": {
-    "bottom": "chiseled:block/cinnabar_tiles",
-    "side": "chiseled:block/cinnabar_tiles",
-    "top": "chiseled:block/cinnabar_tiles"
-  }
-}

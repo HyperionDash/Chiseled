@@ -1,13 +1,14 @@
 {
   "type": "minecraft:crafting_shaped",
   "category": "building",
+  "group": "stained_terracotta",
   "key": {
     "#": "chiseled:terracotta_bricks",
-    "0": "minecraft:gray_dye"
+    "X": "minecraft:gray_dye"
   },
   "pattern": [
     "###",
-    "#0#",
+    "#X#",
     "###"
   ],
   "result": {

@@ -1,17 +1,17 @@
 package net.hyper.chiseled.reference;
 
+import net.hyper.silliestlib.utils.SilliestLibRegUtils;
 import net.minecraft.references.BlockItemId;
+import net.minecraft.world.level.block.ColorCollection;
 
 import static net.hyper.silliestlib.utils.SilliestLibRegUtils.createBlockItemId;
 
 public interface ChiseledBlockItemIds {
-    // Stone BlockItemIds
     BlockItemId STONE_WALL = createBlockItemId("stone_wall");
     BlockItemId POLISHED_STONE = createBlockItemId("polished_stone");
     BlockItemId POLISHED_STONE_STAIRS = createBlockItemId("polished_stone_stairs");
     BlockItemId POLISHED_STONE_SLAB = createBlockItemId("polished_stone_slab");
     BlockItemId POLISHED_STONE_WALL = createBlockItemId("polished_stone_wall");
-    BlockItemId STONE_PILLAR = createBlockItemId("stone_pillar");
     BlockItemId CUT_STONE_BRICKS = createBlockItemId("cut_stone_bricks");
     BlockItemId CRACKED_CUT_STONE_BRICKS = createBlockItemId("cracked_cut_stone_bricks");
     BlockItemId CUT_STONE_BRICK_STAIRS = createBlockItemId("cut_stone_brick_stairs");
@@ -29,68 +29,54 @@ public interface ChiseledBlockItemIds {
     BlockItemId MOSSY_STONE_TILE_SLAB = createBlockItemId("mossy_stone_tile_slab");
     BlockItemId MOSSY_STONE_TILE_WALL = createBlockItemId("mossy_stone_tile_wall");
 
-    // Granite BlockItemIds
     BlockItemId POLISHED_GRANITE_WALL = createBlockItemId("polished_granite_wall");
-    BlockItemId POLISHED_GRANITE_PILLAR = createBlockItemId("polished_granite_pillar");
     BlockItemId POLISHED_GRANITE_BRICKS = createBlockItemId("polished_granite_bricks");
-    BlockItemId CRACKED_POLISHED_GRANITE_BRICKS = createBlockItemId("cracked_polished_granite_bricks");
     BlockItemId POLISHED_GRANITE_BRICK_STAIRS = createBlockItemId("polished_granite_brick_stairs");
     BlockItemId POLISHED_GRANITE_BRICK_SLAB = createBlockItemId("polished_granite_brick_slab");
     BlockItemId POLISHED_GRANITE_BRICK_WALL = createBlockItemId("polished_granite_brick_wall");
     BlockItemId CUT_POLISHED_GRANITE_BRICKS = createBlockItemId("cut_polished_granite_bricks");
-    BlockItemId CRACKED_CUT_POLISHED_GRANITE_BRICKS = createBlockItemId("cracked_cut_polished_granite_bricks");
     BlockItemId CUT_POLISHED_GRANITE_BRICK_STAIRS = createBlockItemId("cut_polished_granite_brick_stairs");
     BlockItemId CUT_POLISHED_GRANITE_BRICK_SLAB = createBlockItemId("cut_polished_granite_brick_slab");
     BlockItemId POLISHED_GRANITE_TILES = createBlockItemId("polished_granite_tiles");
-    BlockItemId CRACKED_POLISHED_GRANITE_TILES = createBlockItemId("cracked_polished_granite_tiles");
     BlockItemId POLISHED_GRANITE_TILE_STAIRS = createBlockItemId("polished_granite_tile_stairs");
     BlockItemId POLISHED_GRANITE_TILE_SLAB = createBlockItemId("polished_granite_tile_slab");
     BlockItemId POLISHED_GRANITE_TILE_WALL = createBlockItemId("polished_granite_tile_wall");
 
-    // Diorite BlockItemIds
     BlockItemId POLISHED_DIORITE_WALL = createBlockItemId("polished_diorite_wall");
-    BlockItemId POLISHED_DIORITE_PILLAR = createBlockItemId("polished_diorite_pillar");
     BlockItemId POLISHED_DIORITE_BRICKS = createBlockItemId("polished_diorite_bricks");
-    BlockItemId CRACKED_POLISHED_DIORITE_BRICKS = createBlockItemId("cracked_polished_diorite_bricks");
     BlockItemId POLISHED_DIORITE_BRICK_STAIRS = createBlockItemId("polished_diorite_brick_stairs");
     BlockItemId POLISHED_DIORITE_BRICK_SLAB = createBlockItemId("polished_diorite_brick_slab");
     BlockItemId POLISHED_DIORITE_BRICK_WALL = createBlockItemId("polished_diorite_brick_wall");
     BlockItemId CUT_POLISHED_DIORITE_BRICKS = createBlockItemId("cut_polished_diorite_bricks");
-    BlockItemId CRACKED_CUT_POLISHED_DIORITE_BRICKS = createBlockItemId("cracked_cut_polished_diorite_bricks");
     BlockItemId CUT_POLISHED_DIORITE_BRICK_STAIRS = createBlockItemId("cut_polished_diorite_brick_stairs");
     BlockItemId CUT_POLISHED_DIORITE_BRICK_SLAB = createBlockItemId("cut_polished_diorite_brick_slab");
     BlockItemId POLISHED_DIORITE_TILES = createBlockItemId("polished_diorite_tiles");
-    BlockItemId CRACKED_POLISHED_DIORITE_TILES = createBlockItemId("cracked_polished_diorite_tiles");
     BlockItemId POLISHED_DIORITE_TILE_STAIRS = createBlockItemId("polished_diorite_tile_stairs");
     BlockItemId POLISHED_DIORITE_TILE_SLAB = createBlockItemId("polished_diorite_tile_slab");
     BlockItemId POLISHED_DIORITE_TILE_WALL = createBlockItemId("polished_diorite_tile_wall");
 
-    // Andesite BlockItemIds
     BlockItemId POLISHED_ANDESITE_WALL = createBlockItemId("polished_andesite_wall");
-    BlockItemId POLISHED_ANDESITE_PILLAR = createBlockItemId("polished_andesite_pillar");
     BlockItemId POLISHED_ANDESITE_BRICKS = createBlockItemId("polished_andesite_bricks");
-    BlockItemId CRACKED_POLISHED_ANDESITE_BRICKS = createBlockItemId("cracked_polished_andesite_bricks");
     BlockItemId POLISHED_ANDESITE_BRICK_STAIRS = createBlockItemId("polished_andesite_brick_stairs");
     BlockItemId POLISHED_ANDESITE_BRICK_SLAB = createBlockItemId("polished_andesite_brick_slab");
     BlockItemId POLISHED_ANDESITE_BRICK_WALL = createBlockItemId("polished_andesite_brick_wall");
     BlockItemId CUT_POLISHED_ANDESITE_BRICKS = createBlockItemId("cut_polished_andesite_bricks");
-    BlockItemId CRACKED_CUT_POLISHED_ANDESITE_BRICKS = createBlockItemId("cracked_cut_polished_andesite_bricks");
     BlockItemId CUT_POLISHED_ANDESITE_BRICK_STAIRS = createBlockItemId("cut_polished_andesite_brick_stairs");
     BlockItemId CUT_POLISHED_ANDESITE_BRICK_SLAB = createBlockItemId("cut_polished_andesite_brick_slab");
     BlockItemId POLISHED_ANDESITE_TILES = createBlockItemId("polished_andesite_tiles");
-    BlockItemId CRACKED_POLISHED_ANDESITE_TILES = createBlockItemId("cracked_polished_andesite_tiles");
     BlockItemId POLISHED_ANDESITE_TILE_STAIRS = createBlockItemId("polished_andesite_tile_stairs");
     BlockItemId POLISHED_ANDESITE_TILE_SLAB = createBlockItemId("polished_andesite_tile_slab");
     BlockItemId POLISHED_ANDESITE_TILE_WALL = createBlockItemId("polished_andesite_tile_wall");
 
-    // Deepslate BlockItemIds
-    BlockItemId DEEPSLATE_PILLAR = createBlockItemId("deepslate_pillar");
     BlockItemId CUT_DEEPSLATE_BRICKS = createBlockItemId("cut_deepslate_bricks");
     BlockItemId CRACKED_CUT_DEEPSLATE_BRICKS = createBlockItemId("cracked_cut_deepslate_bricks");
     BlockItemId CUT_DEEPSLATE_BRICK_STAIRS = createBlockItemId("cut_deepslate_brick_stairs");
     BlockItemId CUT_DEEPSLATE_BRICK_SLAB = createBlockItemId("cut_deepslate_brick_slab");
 
-    // Brick BlockItemIds
+    BlockItemId CUT_TUFF_BRICKS = createBlockItemId("cut_tuff_bricks");
+    BlockItemId CUT_TUFF_BRICK_STAIRS = createBlockItemId("cut_tuff_brick_stairs");
+    BlockItemId CUT_TUFF_BRICK_SLAB = createBlockItemId("cut_tuff_brick_slab");
+    
     BlockItemId CRACKED_BRICKS = createBlockItemId("cracked_bricks");
     BlockItemId WEATHERED_BRICKS = createBlockItemId("weathered_bricks");
     BlockItemId WEATHERED_BRICK_STAIRS = createBlockItemId("weathered_brick_stairs");
@@ -101,32 +87,18 @@ public interface ChiseledBlockItemIds {
     BlockItemId MOSSY_BRICK_SLAB = createBlockItemId("mossy_brick_slab");
     BlockItemId MOSSY_BRICK_WALL = createBlockItemId("mossy_brick_wall");
 
-    // Packed Mud BlockItemIds
     BlockItemId PACKED_MUD_STAIRS = createBlockItemId("packed_mud_stairs");
     BlockItemId PACKED_MUD_SLAB = createBlockItemId("packed_mud_slab");
     BlockItemId PACKED_MUD_WALL = createBlockItemId("packed_mud_wall");
-    BlockItemId MOSSY_MUD_BRICKS = createBlockItemId("mossy_mud_bricks");
-    BlockItemId MOSSY_MUD_BRICK_STAIRS = createBlockItemId("mossy_mud_brick_stairs");
-    BlockItemId MOSSY_MUD_BRICK_SLAB = createBlockItemId("mossy_mud_brick_slab");
-    BlockItemId MOSSY_MUD_BRICK_WALL = createBlockItemId("mossy_mud_brick_wall");
     BlockItemId CUT_MUD_BRICKS = createBlockItemId("cut_mud_bricks");
     BlockItemId CUT_MUD_BRICK_STAIRS = createBlockItemId("cut_mud_brick_stairs");
     BlockItemId CUT_MUD_BRICK_SLAB = createBlockItemId("cut_mud_brick_slab");
-    BlockItemId MOSSY_CUT_MUD_BRICKS = createBlockItemId("mossy_cut_mud_bricks");
-    BlockItemId MOSSY_CUT_MUD_BRICK_STAIRS = createBlockItemId("mossy_cut_mud_brick_stairs");
-    BlockItemId MOSSY_CUT_MUD_BRICK_SLAB = createBlockItemId("mossy_cut_mud_brick_slab");
     BlockItemId MUD_TILES = createBlockItemId("mud_tiles");
     BlockItemId MUD_TILE_STAIRS = createBlockItemId("mud_tile_stairs");
     BlockItemId MUD_TILE_SLAB = createBlockItemId("mud_tile_slab");
     BlockItemId MUD_TILE_WALL = createBlockItemId("mud_tile_wall");
-    BlockItemId MOSSY_MUD_TILES = createBlockItemId("mossy_mud_tiles");
-    BlockItemId MOSSY_MUD_TILE_STAIRS = createBlockItemId("mossy_mud_tile_stairs");
-    BlockItemId MOSSY_MUD_TILE_SLAB = createBlockItemId("mossy_mud_tile_slab");
-    BlockItemId MOSSY_MUD_TILE_WALL = createBlockItemId("mossy_mud_tile_wall");
 
-    // Sandstone BlockItemIds
     BlockItemId SMOOTH_SANDSTONE_WALL = createBlockItemId("smooth_sandstone_wall");
-    BlockItemId SMOOTH_SANDSTONE_PILLAR = createBlockItemId("smooth_sandstone_pillar");
     BlockItemId SMOOTH_SANDSTONE_BRICKS = createBlockItemId("smooth_sandstone_bricks");
     BlockItemId SMOOTH_SANDSTONE_BRICK_STAIRS = createBlockItemId("smooth_sandstone_brick_stairs");
     BlockItemId SMOOTH_SANDSTONE_BRICK_SLAB = createBlockItemId("smooth_sandstone_brick_slab");
@@ -138,10 +110,8 @@ public interface ChiseledBlockItemIds {
     BlockItemId SMOOTH_SANDSTONE_TILE_STAIRS = createBlockItemId("smooth_sandstone_tile_stairs");
     BlockItemId SMOOTH_SANDSTONE_TILE_SLAB = createBlockItemId("smooth_sandstone_tile_slab");
     BlockItemId SMOOTH_SANDSTONE_TILE_WALL = createBlockItemId("smooth_sandstone_tile_wall");
-    BlockItemId SMOOTH_RED_SANDSTONE_WALL = createBlockItemId("smooth_red_sandstone_wall");
 
-    // Red Sandstone BlockItemIds
-    BlockItemId SMOOTH_RED_SANDSTONE_PILLAR = createBlockItemId("smooth_red_sandstone_pillar");
+    BlockItemId SMOOTH_RED_SANDSTONE_WALL = createBlockItemId("smooth_red_sandstone_wall");
     BlockItemId SMOOTH_RED_SANDSTONE_BRICKS = createBlockItemId("smooth_red_sandstone_bricks");
     BlockItemId SMOOTH_RED_SANDSTONE_BRICK_STAIRS = createBlockItemId("smooth_red_sandstone_brick_stairs");
     BlockItemId SMOOTH_RED_SANDSTONE_BRICK_SLAB = createBlockItemId("smooth_red_sandstone_brick_slab");
@@ -154,46 +124,55 @@ public interface ChiseledBlockItemIds {
     BlockItemId SMOOTH_RED_SANDSTONE_TILE_SLAB = createBlockItemId("smooth_red_sandstone_tile_slab");
     BlockItemId SMOOTH_RED_SANDSTONE_TILE_WALL = createBlockItemId("smooth_red_sandstone_tile_wall");
 
-    // Cinnabar BlockItemIds
-    BlockItemId CRACKED_CINNABAR_BRICKS = createBlockItemId("cracked_cinnabar_bricks");
     BlockItemId CUT_CINNABAR_BRICKS = createBlockItemId("cut_cinnabar_bricks");
-    BlockItemId CRACKED_CUT_CINNABAR_BRICKS = createBlockItemId("cracked_cut_cinnabar_bricks");
     BlockItemId CUT_CINNABAR_BRICK_STAIRS = createBlockItemId("cut_cinnabar_brick_stairs");
     BlockItemId CUT_CINNABAR_BRICK_SLAB = createBlockItemId("cut_cinnabar_brick_slab");
     BlockItemId CINNABAR_TILES = createBlockItemId("cinnabar_tiles");
-    BlockItemId CRACKED_CINNABAR_TILES = createBlockItemId("cracked_cinnabar_tiles");
     BlockItemId CINNABAR_TILE_STAIRS = createBlockItemId("cinnabar_tile_stairs");
     BlockItemId CINNABAR_TILE_SLAB = createBlockItemId("cinnabar_tile_slab");
     BlockItemId CINNABAR_TILE_WALL = createBlockItemId("cinnabar_tile_wall");
 
-    // Sulfur BlockItemIds
-    BlockItemId CRACKED_SULFUR_BRICKS = createBlockItemId("cracked_sulfur_bricks");
     BlockItemId CUT_SULFUR_BRICKS = createBlockItemId("cut_sulfur_bricks");
-    BlockItemId CRACKED_CUT_SULFUR_BRICKS = createBlockItemId("cracked_cut_sulfur_bricks");
     BlockItemId CUT_SULFUR_BRICK_STAIRS = createBlockItemId("cut_sulfur_brick_stairs");
     BlockItemId CUT_SULFUR_BRICK_SLAB = createBlockItemId("cut_sulfur_brick_slab");
     BlockItemId SULFUR_TILES = createBlockItemId("sulfur_tiles");
-    BlockItemId CRACKED_SULFUR_TILES = createBlockItemId("cracked_sulfur_tiles");
     BlockItemId SULFUR_TILE_STAIRS = createBlockItemId("sulfur_tile_stairs");
     BlockItemId SULFUR_TILE_SLAB = createBlockItemId("sulfur_tile_slab");
     BlockItemId SULFUR_TILE_WALL = createBlockItemId("sulfur_tile_wall");
 
-    // Prismarine BlockItemIds
-    BlockItemId POLISHED_PRISMARINE = createBlockItemId("polished_prismarine");
-    BlockItemId POLISHED_PRISMARINE_STAIRS = createBlockItemId("polished_prismarine_stairs");
-    BlockItemId POLISHED_PRISMARINE_SLAB = createBlockItemId("polished_prismarine_slab");
-    BlockItemId POLISHED_PRISMARINE_WALL = createBlockItemId("polished_prismarine_wall");
+    BlockItemId POLISHED_PACKED_ICE = createBlockItemId("polished_packed_ice");
+    BlockItemId POLISHED_PACKED_ICE_STAIRS = createBlockItemId("polished_packed_ice_stairs");
+    BlockItemId POLISHED_PACKED_ICE_SLAB = createBlockItemId("polished_packed_ice_slab");
+    BlockItemId POLISHED_PACKED_ICE_WALL = createBlockItemId("polished_packed_ice_wall");
+    BlockItemId CUT_pACKED_ICE_BRICKS = createBlockItemId("cut_packed_ice_bricks");
+    BlockItemId CUT_pACKED_ICE_BRICK_STAIRS = createBlockItemId("cut_packed_ice_brick_stairs");
+    BlockItemId CUT_pACKED_ICE_BRICK_SLAB = createBlockItemId("cut_packed_ice_brick_slab");
+
+    BlockItemId SNOW_STAIRS = createBlockItemId("snow_stairs");
+    BlockItemId SNOW_SLAB = createBlockItemId("snow_slab");
+    BlockItemId SNOW_WALL = createBlockItemId("snow_wall");
+    BlockItemId CUT_SNOW_BRICKS = createBlockItemId("cut_snow_bricks");
+    BlockItemId CUT_SNOW_BRICK_STAIRS = createBlockItemId("cut_snow_brick_stairs");
+    BlockItemId CUT_SNOW_BRICK_SLAB = createBlockItemId("cut_snow_brick_slab");
+    BlockItemId SNOW_TILES = createBlockItemId("snow_tiles");
+    BlockItemId SNOW_TILE_STAIRS = createBlockItemId("snow_tile_stairs");
+    BlockItemId SNOW_TILE_SLAB = createBlockItemId("snow_tile_slab");
+    BlockItemId SNOW_TILE_WALL = createBlockItemId("snow_tile_wall");
+
+    BlockItemId CUT_CALCITE_BRICKS = createBlockItemId("cut_calcite_bricks");
+    BlockItemId CUT_CALCITE_BRICK_STAIRS = createBlockItemId("cut_calcite_brick_stairs");
+    BlockItemId CUT_CALCITE_BRICK_SLAB = createBlockItemId("cut_calcite_brick_slab");
+
     BlockItemId PRISMARINE_BRICK_WALL = createBlockItemId("prismarine_brick_wall");
     BlockItemId CUT_PRISMARINE_BRICKS = createBlockItemId("cut_prismarine_bricks");
     BlockItemId CUT_PRISMARINE_BRICK_STAIRS = createBlockItemId("cut_prismarine_brick_stairs");
     BlockItemId CUT_PRISMARINE_BRICK_SLAB = createBlockItemId("cut_prismarine_brick_slab");
+    BlockItemId PRISMARINE_TILES = createBlockItemId("prismarine_tiles");
+    BlockItemId PRISMARINE_TILE_STAIRS = createBlockItemId("prismarine_tile_stairs");
+    BlockItemId PRISMARINE_TILE_SLAB = createBlockItemId("prismarine_tile_slab");
+    BlockItemId PRISMARINE_TILE_WALL = createBlockItemId("prismarine_tile_wall");
 
-    // Dark Prismarine BlockItemIds
     BlockItemId DARK_PRISMARINE_WALL = createBlockItemId("dark_prismarine_wall");
-    BlockItemId POLISHED_DARK_PRISMARINE = createBlockItemId("polished_dark_prismarine");
-    BlockItemId POLISHED_DARK_PRISMARINE_STAIRS = createBlockItemId("polished_dark_prismarine_stairs");
-    BlockItemId POLISHED_DARK_PRISMARINE_SLAB = createBlockItemId("polished_dark_prismarine_slab");
-    BlockItemId POLISHED_DARK_PRISMARINE_WALL = createBlockItemId("polished_dark_prismarine_wall");
     BlockItemId DARK_PRISMARINE_BRICKS = createBlockItemId("dark_prismarine_bricks");
     BlockItemId DARK_PRISMARINE_BRICK_STAIRS = createBlockItemId("dark_prismarine_brick_stairs");
     BlockItemId DARK_PRISMARINE_BRICK_SLAB = createBlockItemId("dark_prismarine_brick_slab");
@@ -201,14 +180,15 @@ public interface ChiseledBlockItemIds {
     BlockItemId CUT_DARK_PRISMARINE_BRICKS = createBlockItemId("cut_dark_prismarine_bricks");
     BlockItemId CUT_DARK_PRISMARINE_BRICK_STAIRS = createBlockItemId("cut_dark_prismarine_brick_stairs");
     BlockItemId CUT_DARK_PRISMARINE_BRICK_SLAB = createBlockItemId("cut_dark_prismarine_brick_slab");
+    BlockItemId DARK_PRISMARINE_TILES = createBlockItemId("dark_prismarine_tiles");
+    BlockItemId DARK_PRISMARINE_TILE_STAIRS = createBlockItemId("dark_prismarine_tile_stairs");
+    BlockItemId DARK_PRISMARINE_TILE_SLAB = createBlockItemId("dark_prismarine_tile_slab");
+    BlockItemId DARK_PRISMARINE_TILE_WALL = createBlockItemId("dark_prismarine_tile_wall");
 
-    // Red Nether Brick BlockItemIds
     BlockItemId CRACKED_RED_NETHER_BRICKS = createBlockItemId("cracked_red_nether_bricks");
     BlockItemId RED_NETHER_BRICK_FENCE = createBlockItemId("red_nether_brick_fence");
     BlockItemId CHISELED_RED_NETHER_BRICKS = createBlockItemId("chiseled_red_nether_bricks");
 
-    // Blackstone BlockItemIds
-    BlockItemId POLISHED_BLACKSTONE_PILLAR = createBlockItemId("polished_blackstone_pillar");
     BlockItemId CUT_POLISHED_BLACKSTONE_BRICKS = createBlockItemId("cut_polished_blackstone_bricks");
     BlockItemId CRACKED_CUT_POLISHED_BLACKSTONE_BRICKS = createBlockItemId("cracked_cut_polished_blackstone_bricks");
     BlockItemId CUT_POLISHED_BLACKSTONE_BRICK_STAIRS = createBlockItemId("cut_polished_blackstone_brick_stairs");
@@ -219,7 +199,6 @@ public interface ChiseledBlockItemIds {
     BlockItemId POLISHED_BLACKSTONE_TILE_SLAB = createBlockItemId("polished_blackstone_tile_slab");
     BlockItemId POLISHED_BLACKSTONE_TILE_WALL = createBlockItemId("polished_blackstone_tile_wall");
 
-    // End Stone BlockItemIds
     BlockItemId END_STONE_STAIRS = createBlockItemId("end_stone_stairs");
     BlockItemId END_STONE_SLAB = createBlockItemId("end_stone_slab");
     BlockItemId END_STONE_WALL = createBlockItemId("end_stone_wall");
@@ -227,7 +206,6 @@ public interface ChiseledBlockItemIds {
     BlockItemId POLISHED_END_STONE_STAIRS = createBlockItemId("polished_end_stone_stairs");
     BlockItemId POLISHED_END_STONE_SLAB = createBlockItemId("polished_end_stone_slab");
     BlockItemId POLISHED_END_STONE_WALL = createBlockItemId("polished_end_stone_wall");
-    BlockItemId END_STONE_PILLAR = createBlockItemId("end_stone_pillar");
     BlockItemId CRACKED_END_STONE_BRICKS = createBlockItemId("cracked_end_stone_bricks");
     BlockItemId CUT_END_STONE_BRICKS = createBlockItemId("cut_end_stone_bricks");
     BlockItemId CRACKED_CUT_END_STONE_BRICKS = createBlockItemId("cracked_cut_end_stone_bricks");
@@ -238,8 +216,19 @@ public interface ChiseledBlockItemIds {
     BlockItemId END_STONE_TILE_STAIRS = createBlockItemId("end_stone_tile_stairs");
     BlockItemId END_STONE_TILE_SLAB = createBlockItemId("end_stone_tile_slab");
     BlockItemId END_STONE_TILE_WALL = createBlockItemId("end_stone_tile_wall");
-
-    // Quartz BlockItemIds
+    
+    BlockItemId POLISHED_AMETHYST = createBlockItemId("polished_amethyst");
+    BlockItemId POLISHED_AMETHYST_STAIRS = createBlockItemId("polished_amethyst_stairs");
+    BlockItemId POLISHED_AMETHYST_SLAB = createBlockItemId("polished_amethyst_slab");
+    BlockItemId POLISHED_AMETHYST_WALL = createBlockItemId("polished_amethyst_wall");
+    BlockItemId AMETHYST_BRICKS = createBlockItemId("amethyst_bricks");
+    BlockItemId AMETHYST_BRICK_STAIRS = createBlockItemId("amethyst_brick_stairs");
+    BlockItemId AMETHYST_BRICK_SLAB = createBlockItemId("amethyst_brick_slab");
+    BlockItemId AMETHYST_BRICK_WALL = createBlockItemId("amethyst_brick_wall");
+    BlockItemId CUT_AMETHYST_BRICKS = createBlockItemId("cut_amethyst_bricks");
+    BlockItemId CUT_AMETHYST_BRICK_STAIRS = createBlockItemId("cut_amethyst_brick_stairs");
+    BlockItemId CUT_AMETHYST_BRICK_SLAB = createBlockItemId("cut_amethyst_brick_slab");
+    
     BlockItemId QUARTZ_WALL = createBlockItemId("quartz_wall");
     BlockItemId SMOOTH_QUARTZ_WALL = createBlockItemId("smooth_quartz_wall");
     BlockItemId QUARTZ_BRICK_STAIRS = createBlockItemId("quartz_brick_stairs");
@@ -253,140 +242,23 @@ public interface ChiseledBlockItemIds {
     BlockItemId QUARTZ_TILE_SLAB = createBlockItemId("quartz_tile_slab");
     BlockItemId QUARTZ_TILE_WALL = createBlockItemId("quartz_tile_wall");
 
-    // Terracotta BlockItemIds
-    BlockItemId TERRACOTTA_STAIRS = createBlockItemId("terracotta_stairs");
-    BlockItemId TERRACOTTA_SLAB = createBlockItemId("terracotta_slab");
-    BlockItemId TERRACOTTA_WALL = createBlockItemId("terracotta_wall");
     BlockItemId TERRACOTTA_BRICKS = createBlockItemId("terracotta_bricks");
     BlockItemId TERRACOTTA_BRICK_STAIRS = createBlockItemId("terracotta_brick_stairs");
     BlockItemId TERRACOTTA_BRICK_SLAB = createBlockItemId("terracotta_brick_slab");
     BlockItemId TERRACOTTA_BRICK_WALL = createBlockItemId("terracotta_brick_wall");
-    BlockItemId WHITE_CONCRETE_WALL = createBlockItemId("white_concrete_wall");
-    BlockItemId WHITE_TERRACOTTA_STAIRS = createBlockItemId("white_terracotta_stairs");
-    BlockItemId WHITE_TERRACOTTA_SLAB = createBlockItemId("white_terracotta_slab");
-    BlockItemId WHITE_TERRACOTTA_WALL = createBlockItemId("white_terracotta_wall");
-    BlockItemId WHITE_TERRACOTTA_BRICKS = createBlockItemId("white_terracotta_bricks");
-    BlockItemId WHITE_TERRACOTTA_BRICK_STAIRS = createBlockItemId("white_terracotta_brick_stairs");
-    BlockItemId WHITE_TERRACOTTA_BRICK_SLAB = createBlockItemId("white_terracotta_brick_slab");
-    BlockItemId WHITE_TERRACOTTA_BRICK_WALL = createBlockItemId("white_terracotta_brick_wall");
-    BlockItemId LIGHT_GRAY_CONCRETE_WALL = createBlockItemId("light_gray_concrete_wall");
-    BlockItemId LIGHT_GRAY_TERRACOTTA_STAIRS = createBlockItemId("light_gray_terracotta_stairs");
-    BlockItemId LIGHT_GRAY_TERRACOTTA_SLAB = createBlockItemId("light_gray_terracotta_slab");
-    BlockItemId LIGHT_GRAY_TERRACOTTA_WALL = createBlockItemId("light_gray_terracotta_wall");
-    BlockItemId LIGHT_GRAY_TERRACOTTA_BRICKS = createBlockItemId("light_gray_terracotta_bricks");
-    BlockItemId LIGHT_GRAY_TERRACOTTA_BRICK_STAIRS = createBlockItemId("light_gray_terracotta_brick_stairs");
-    BlockItemId LIGHT_GRAY_TERRACOTTA_BRICK_SLAB = createBlockItemId("light_gray_terracotta_brick_slab");
-    BlockItemId LIGHT_GRAY_TERRACOTTA_BRICK_WALL = createBlockItemId("light_gray_terracotta_brick_wall");
-    BlockItemId GRAY_CONCRETE_WALL = createBlockItemId("gray_concrete_wall");
-    BlockItemId GRAY_TERRACOTTA_STAIRS = createBlockItemId("gray_terracotta_stairs");
-    BlockItemId GRAY_TERRACOTTA_SLAB = createBlockItemId("gray_terracotta_slab");
-    BlockItemId GRAY_TERRACOTTA_WALL = createBlockItemId("gray_terracotta_wall");
-    BlockItemId GRAY_TERRACOTTA_BRICKS = createBlockItemId("gray_terracotta_bricks");
-    BlockItemId GRAY_TERRACOTTA_BRICK_STAIRS = createBlockItemId("gray_terracotta_brick_stairs");
-    BlockItemId GRAY_TERRACOTTA_BRICK_SLAB = createBlockItemId("gray_terracotta_brick_slab");
-    BlockItemId GRAY_TERRACOTTA_BRICK_WALL = createBlockItemId("gray_terracotta_brick_wall");
-    BlockItemId BLACK_CONCRETE_WALL = createBlockItemId("black_concrete_wall");
-    BlockItemId BLACK_TERRACOTTA_STAIRS = createBlockItemId("black_terracotta_stairs");
-    BlockItemId BLACK_TERRACOTTA_SLAB = createBlockItemId("black_terracotta_slab");
-    BlockItemId BLACK_TERRACOTTA_WALL = createBlockItemId("black_terracotta_wall");
-    BlockItemId BLACK_TERRACOTTA_BRICKS = createBlockItemId("black_terracotta_bricks");
-    BlockItemId BLACK_TERRACOTTA_BRICK_STAIRS = createBlockItemId("black_terracotta_brick_stairs");
-    BlockItemId BLACK_TERRACOTTA_BRICK_SLAB = createBlockItemId("black_terracotta_brick_slab");
-    BlockItemId BLACK_TERRACOTTA_BRICK_WALL = createBlockItemId("black_terracotta_brick_wall");
-    BlockItemId BROWN_CONCRETE_WALL = createBlockItemId("brown_concrete_wall");
-    BlockItemId BROWN_TERRACOTTA_STAIRS = createBlockItemId("brown_terracotta_stairs");
-    BlockItemId BROWN_TERRACOTTA_SLAB = createBlockItemId("brown_terracotta_slab");
-    BlockItemId BROWN_TERRACOTTA_WALL = createBlockItemId("brown_terracotta_wall");
-    BlockItemId BROWN_TERRACOTTA_BRICKS = createBlockItemId("brown_terracotta_bricks");
-    BlockItemId BROWN_TERRACOTTA_BRICK_STAIRS = createBlockItemId("brown_terracotta_brick_stairs");
-    BlockItemId BROWN_TERRACOTTA_BRICK_SLAB = createBlockItemId("brown_terracotta_brick_slab");
-    BlockItemId BROWN_TERRACOTTA_BRICK_WALL = createBlockItemId("brown_terracotta_brick_wall");
-    BlockItemId RED_CONCRETE_WALL = createBlockItemId("red_concrete_wall");
-    BlockItemId RED_TERRACOTTA_STAIRS = createBlockItemId("red_terracotta_stairs");
-    BlockItemId RED_TERRACOTTA_SLAB = createBlockItemId("red_terracotta_slab");
-    BlockItemId RED_TERRACOTTA_WALL = createBlockItemId("red_terracotta_wall");
-    BlockItemId RED_TERRACOTTA_BRICKS = createBlockItemId("red_terracotta_bricks");
-    BlockItemId RED_TERRACOTTA_BRICK_STAIRS = createBlockItemId("red_terracotta_brick_stairs");
-    BlockItemId RED_TERRACOTTA_BRICK_SLAB = createBlockItemId("red_terracotta_brick_slab");
-    BlockItemId RED_TERRACOTTA_BRICK_WALL = createBlockItemId("red_terracotta_brick_wall");
-    BlockItemId ORANGE_CONCRETE_WALL = createBlockItemId("orange_concrete_wall");
-    BlockItemId ORANGE_TERRACOTTA_STAIRS = createBlockItemId("orange_terracotta_stairs");
-    BlockItemId ORANGE_TERRACOTTA_SLAB = createBlockItemId("orange_terracotta_slab");
-    BlockItemId ORANGE_TERRACOTTA_WALL = createBlockItemId("orange_terracotta_wall");
-    BlockItemId ORANGE_TERRACOTTA_BRICKS = createBlockItemId("orange_terracotta_bricks");
-    BlockItemId ORANGE_TERRACOTTA_BRICK_STAIRS = createBlockItemId("orange_terracotta_brick_stairs");
-    BlockItemId ORANGE_TERRACOTTA_BRICK_SLAB = createBlockItemId("orange_terracotta_brick_slab");
-    BlockItemId ORANGE_TERRACOTTA_BRICK_WALL = createBlockItemId("orange_terracotta_brick_wall");
-    BlockItemId YELLOW_CONCRETE_WALL = createBlockItemId("yellow_concrete_wall");
-    BlockItemId YELLOW_TERRACOTTA_STAIRS = createBlockItemId("yellow_terracotta_stairs");
-    BlockItemId YELLOW_TERRACOTTA_SLAB = createBlockItemId("yellow_terracotta_slab");
-    BlockItemId YELLOW_TERRACOTTA_WALL = createBlockItemId("yellow_terracotta_wall");
-    BlockItemId YELLOW_TERRACOTTA_BRICKS = createBlockItemId("yellow_terracotta_bricks");
-    BlockItemId YELLOW_TERRACOTTA_BRICK_STAIRS = createBlockItemId("yellow_terracotta_brick_stairs");
-    BlockItemId YELLOW_TERRACOTTA_BRICK_SLAB = createBlockItemId("yellow_terracotta_brick_slab");
-    BlockItemId YELLOW_TERRACOTTA_BRICK_WALL = createBlockItemId("yellow_terracotta_brick_wall");
-    BlockItemId LIME_CONCRETE_WALL = createBlockItemId("lime_concrete_wall");
-    BlockItemId LIME_TERRACOTTA_STAIRS = createBlockItemId("lime_terracotta_stairs");
-    BlockItemId LIME_TERRACOTTA_SLAB = createBlockItemId("lime_terracotta_slab");
-    BlockItemId LIME_TERRACOTTA_WALL = createBlockItemId("lime_terracotta_wall");
-    BlockItemId LIME_TERRACOTTA_BRICKS = createBlockItemId("lime_terracotta_bricks");
-    BlockItemId LIME_TERRACOTTA_BRICK_STAIRS = createBlockItemId("lime_terracotta_brick_stairs");
-    BlockItemId LIME_TERRACOTTA_BRICK_SLAB = createBlockItemId("lime_terracotta_brick_slab");
-    BlockItemId LIME_TERRACOTTA_BRICK_WALL = createBlockItemId("lime_terracotta_brick_wall");
-    BlockItemId GREEN_CONCRETE_WALL = createBlockItemId("green_concrete_wall");
-    BlockItemId GREEN_TERRACOTTA_STAIRS = createBlockItemId("green_terracotta_stairs");
-    BlockItemId GREEN_TERRACOTTA_SLAB = createBlockItemId("green_terracotta_slab");
-    BlockItemId GREEN_TERRACOTTA_WALL = createBlockItemId("green_terracotta_wall");
-    BlockItemId GREEN_TERRACOTTA_BRICKS = createBlockItemId("green_terracotta_bricks");
-    BlockItemId GREEN_TERRACOTTA_BRICK_STAIRS = createBlockItemId("green_terracotta_brick_stairs");
-    BlockItemId GREEN_TERRACOTTA_BRICK_SLAB = createBlockItemId("green_terracotta_brick_slab");
-    BlockItemId GREEN_TERRACOTTA_BRICK_WALL = createBlockItemId("green_terracotta_brick_wall");
-    BlockItemId CYAN_CONCRETE_WALL = createBlockItemId("cyan_concrete_wall");
-    BlockItemId CYAN_TERRACOTTA_STAIRS = createBlockItemId("cyan_terracotta_stairs");
-    BlockItemId CYAN_TERRACOTTA_SLAB = createBlockItemId("cyan_terracotta_slab");
-    BlockItemId CYAN_TERRACOTTA_WALL = createBlockItemId("cyan_terracotta_wall");
-    BlockItemId CYAN_TERRACOTTA_BRICKS = createBlockItemId("cyan_terracotta_bricks");
-    BlockItemId CYAN_TERRACOTTA_BRICK_STAIRS = createBlockItemId("cyan_terracotta_brick_stairs");
-    BlockItemId CYAN_TERRACOTTA_BRICK_SLAB = createBlockItemId("cyan_terracotta_brick_slab");
-    BlockItemId CYAN_TERRACOTTA_BRICK_WALL = createBlockItemId("cyan_terracotta_brick_wall");
-    BlockItemId LIGHT_BLUE_CONCRETE_WALL = createBlockItemId("light_blue_concrete_wall");
-    BlockItemId LIGHT_BLUE_TERRACOTTA_STAIRS = createBlockItemId("light_blue_terracotta_stairs");
-    BlockItemId LIGHT_BLUE_TERRACOTTA_SLAB = createBlockItemId("light_blue_terracotta_slab");
-    BlockItemId LIGHT_BLUE_TERRACOTTA_WALL = createBlockItemId("light_blue_terracotta_wall");
-    BlockItemId LIGHT_BLUE_TERRACOTTA_BRICKS = createBlockItemId("light_blue_terracotta_bricks");
-    BlockItemId LIGHT_BLUE_TERRACOTTA_BRICK_STAIRS = createBlockItemId("light_blue_terracotta_brick_stairs");
-    BlockItemId LIGHT_BLUE_TERRACOTTA_BRICK_SLAB = createBlockItemId("light_blue_terracotta_brick_slab");
-    BlockItemId LIGHT_BLUE_TERRACOTTA_BRICK_WALL = createBlockItemId("light_blue_terracotta_brick_wall");
-    BlockItemId BLUE_CONCRETE_WALL = createBlockItemId("blue_concrete_wall");
-    BlockItemId BLUE_TERRACOTTA_STAIRS = createBlockItemId("blue_terracotta_stairs");
-    BlockItemId BLUE_TERRACOTTA_SLAB = createBlockItemId("blue_terracotta_slab");
-    BlockItemId BLUE_TERRACOTTA_WALL = createBlockItemId("blue_terracotta_wall");
-    BlockItemId BLUE_TERRACOTTA_BRICKS = createBlockItemId("blue_terracotta_bricks");
-    BlockItemId BLUE_TERRACOTTA_BRICK_STAIRS = createBlockItemId("blue_terracotta_brick_stairs");
-    BlockItemId BLUE_TERRACOTTA_BRICK_SLAB = createBlockItemId("blue_terracotta_brick_slab");
-    BlockItemId BLUE_TERRACOTTA_BRICK_WALL = createBlockItemId("blue_terracotta_brick_wall");
-    BlockItemId PURPLE_CONCRETE_WALL = createBlockItemId("purple_concrete_wall");
-    BlockItemId PURPLE_TERRACOTTA_STAIRS = createBlockItemId("purple_terracotta_stairs");
-    BlockItemId PURPLE_TERRACOTTA_SLAB = createBlockItemId("purple_terracotta_slab");
-    BlockItemId PURPLE_TERRACOTTA_WALL = createBlockItemId("purple_terracotta_wall");
-    BlockItemId PURPLE_TERRACOTTA_BRICKS = createBlockItemId("purple_terracotta_bricks");
-    BlockItemId PURPLE_TERRACOTTA_BRICK_STAIRS = createBlockItemId("purple_terracotta_brick_stairs");
-    BlockItemId PURPLE_TERRACOTTA_BRICK_SLAB = createBlockItemId("purple_terracotta_brick_slab");
-    BlockItemId PURPLE_TERRACOTTA_BRICK_WALL = createBlockItemId("purple_terracotta_brick_wall");
-    BlockItemId MAGENTA_CONCRETE_WALL = createBlockItemId("magenta_concrete_wall");
-    BlockItemId MAGENTA_TERRACOTTA_STAIRS = createBlockItemId("magenta_terracotta_stairs");
-    BlockItemId MAGENTA_TERRACOTTA_SLAB = createBlockItemId("magenta_terracotta_slab");
-    BlockItemId MAGENTA_TERRACOTTA_WALL = createBlockItemId("magenta_terracotta_wall");
-    BlockItemId MAGENTA_TERRACOTTA_BRICKS = createBlockItemId("magenta_terracotta_bricks");
-    BlockItemId MAGENTA_TERRACOTTA_BRICK_STAIRS = createBlockItemId("magenta_terracotta_brick_stairs");
-    BlockItemId MAGENTA_TERRACOTTA_BRICK_SLAB = createBlockItemId("magenta_terracotta_brick_slab");
-    BlockItemId MAGENTA_TERRACOTTA_BRICK_WALL = createBlockItemId("magenta_terracotta_brick_wall");
-    BlockItemId PINK_CONCRETE_WALL = createBlockItemId("pink_concrete_wall");
-    BlockItemId PINK_TERRACOTTA_STAIRS = createBlockItemId("pink_terracotta_stairs");
-    BlockItemId PINK_TERRACOTTA_SLAB = createBlockItemId("pink_terracotta_slab");
-    BlockItemId PINK_TERRACOTTA_WALL = createBlockItemId("pink_terracotta_wall");
-    BlockItemId PINK_TERRACOTTA_BRICKS = createBlockItemId("pink_terracotta_bricks");
-    BlockItemId PINK_TERRACOTTA_BRICK_STAIRS = createBlockItemId("pink_terracotta_brick_stairs");
-    BlockItemId PINK_TERRACOTTA_BRICK_SLAB = createBlockItemId("pink_terracotta_brick_slab");
-    BlockItemId PINK_TERRACOTTA_BRICK_WALL = createBlockItemId("pink_terracotta_brick_wall");
+    BlockItemId TERRACOTTA_STAIRS = createBlockItemId("terracotta_stairs");
+    BlockItemId TERRACOTTA_WALL = createBlockItemId("terracotta_wall");
+    BlockItemId TERRACOTTA_SLAB = createBlockItemId("terracotta_slab");
+    ColorCollection<BlockItemId> DYED_TERRACOTTA_BRICKS = createColorCollectionIds("terracotta_bricks");
+    ColorCollection<BlockItemId> DYED_TERRACOTTA_BRICK_STAIRS = createColorCollectionIds("terracotta_brick_stairs");
+    ColorCollection<BlockItemId> DYED_TERRACOTTA_BRICK_SLAB = createColorCollectionIds("terracotta_brick_slab");
+    ColorCollection<BlockItemId> DYED_TERRACOTTA_BRICK_WALL = createColorCollectionIds("terracotta_brick_wall");
+    ColorCollection<BlockItemId> DYED_TERRACOTTA_STAIRS = createColorCollectionIds("terracotta_stairs");
+    ColorCollection<BlockItemId> DYED_TERRACOTTA_SLAB = createColorCollectionIds("terracotta_slab");
+    ColorCollection<BlockItemId> DYED_TERRACOTTA_WALL = createColorCollectionIds("terracotta_wall");
+    ColorCollection<BlockItemId> CONCRETE_WALL = createColorCollectionIds("concrete_wall");
+
+    private static ColorCollection<BlockItemId> createColorCollectionIds(String baseName) {
+        return ColorCollection.prefixWithColor(ColorCollection.create(baseName)).map(SilliestLibRegUtils::createBlockItemId);
+    }
 }

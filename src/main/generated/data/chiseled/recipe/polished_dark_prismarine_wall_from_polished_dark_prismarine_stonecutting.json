@@ -1,7 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "ingredient": "chiseled:polished_dark_prismarine",
-  "result": {
-    "id": "chiseled:polished_dark_prismarine_wall"
-  }
-}

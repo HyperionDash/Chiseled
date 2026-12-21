@@ -85,7 +85,7 @@ public interface ChiseledCreativeModeTabs {
                 output.accept(ChiseledItems.CRACKED_CUT_DEEPSLATE_BRICKS);
                 output.accept(ChiseledItems.CUT_DEEPSLATE_BRICK_STAIRS);
                 output.accept(ChiseledItems.CUT_DEEPSLATE_BRICK_SLAB);
-                
+
                 output.accept(ChiseledItems.CUT_TUFF_BRICKS);
                 output.accept(ChiseledItems.CUT_TUFF_BRICK_STAIRS);
                 output.accept(ChiseledItems.CUT_TUFF_BRICK_SLAB);
@@ -110,6 +110,150 @@ public interface ChiseledCreativeModeTabs {
                 output.accept(ChiseledItems.MUD_TILE_STAIRS);
                 output.accept(ChiseledItems.MUD_TILE_SLAB);
                 output.accept(ChiseledItems.MUD_TILE_WALL);
+
+                output.accept(ChiseledItems.SMOOTH_SANDSTONE_WALL);
+                output.accept(ChiseledItems.SMOOTH_SANDSTONE_BRICKS);
+                output.accept(ChiseledItems.SMOOTH_SANDSTONE_BRICK_STAIRS);
+                output.accept(ChiseledItems.SMOOTH_SANDSTONE_BRICK_SLAB);
+                output.accept(ChiseledItems.SMOOTH_SANDSTONE_BRICK_WALL);
+                output.accept(ChiseledItems.CUT_SMOOTH_SANDSTONE_BRICKS);
+                output.accept(ChiseledItems.CUT_SMOOTH_SANDSTONE_BRICK_STAIRS);
+                output.accept(ChiseledItems.CUT_SMOOTH_SANDSTONE_BRICK_SLAB);
+                output.accept(ChiseledItems.SMOOTH_SANDSTONE_TILES);
+                output.accept(ChiseledItems.SMOOTH_SANDSTONE_TILE_STAIRS);
+                output.accept(ChiseledItems.SMOOTH_SANDSTONE_TILE_SLAB);
+                output.accept(ChiseledItems.SMOOTH_SANDSTONE_TILE_WALL);
+
+                output.accept(ChiseledItems.SMOOTH_RED_SANDSTONE_WALL);
+                output.accept(ChiseledItems.SMOOTH_RED_SANDSTONE_BRICKS);
+                output.accept(ChiseledItems.SMOOTH_RED_SANDSTONE_BRICK_STAIRS);
+                output.accept(ChiseledItems.SMOOTH_RED_SANDSTONE_BRICK_SLAB);
+                output.accept(ChiseledItems.SMOOTH_RED_SANDSTONE_BRICK_WALL);
+                output.accept(ChiseledItems.CUT_SMOOTH_RED_SANDSTONE_BRICKS);
+                output.accept(ChiseledItems.CUT_SMOOTH_RED_SANDSTONE_BRICK_STAIRS);
+                output.accept(ChiseledItems.CUT_SMOOTH_RED_SANDSTONE_BRICK_SLAB);
+                output.accept(ChiseledItems.SMOOTH_RED_SANDSTONE_TILES);
+                output.accept(ChiseledItems.SMOOTH_RED_SANDSTONE_TILE_STAIRS);
+                output.accept(ChiseledItems.SMOOTH_RED_SANDSTONE_TILE_SLAB);
+                output.accept(ChiseledItems.SMOOTH_RED_SANDSTONE_TILE_WALL);
+
+                output.accept(ChiseledItems.CUT_CINNABAR_BRICKS);
+                output.accept(ChiseledItems.CUT_CINNABAR_BRICK_STAIRS);
+                output.accept(ChiseledItems.CUT_CINNABAR_BRICK_SLAB);
+                output.accept(ChiseledItems.CINNABAR_TILES);
+                output.accept(ChiseledItems.CINNABAR_TILE_STAIRS);
+                output.accept(ChiseledItems.CINNABAR_TILE_SLAB);
+                output.accept(ChiseledItems.CINNABAR_TILE_WALL);
+
+                output.accept(ChiseledItems.CUT_SULFUR_BRICKS);
+                output.accept(ChiseledItems.CUT_SULFUR_BRICK_STAIRS);
+                output.accept(ChiseledItems.CUT_SULFUR_BRICK_SLAB);
+                output.accept(ChiseledItems.SULFUR_TILES);
+                output.accept(ChiseledItems.SULFUR_TILE_STAIRS);
+                output.accept(ChiseledItems.SULFUR_TILE_SLAB);
+                output.accept(ChiseledItems.SULFUR_TILE_WALL);
+
+                output.accept(ChiseledItems.POLISHED_PACKED_ICE);
+                output.accept(ChiseledItems.POLISHED_PACKED_ICE_STAIRS);
+                output.accept(ChiseledItems.POLISHED_PACKED_ICE_SLAB);
+                output.accept(ChiseledItems.POLISHED_PACKED_ICE_WALL);
+                output.accept(ChiseledItems.CUT_PACKED_ICE_BRICKS);
+                output.accept(ChiseledItems.CUT_PACKED_ICE_BRICK_STAIRS);
+                output.accept(ChiseledItems.CUT_PACKED_ICE_BRICK_SLAB);
+
+                output.accept(ChiseledItems.SNOW_STAIRS);
+                output.accept(ChiseledItems.SNOW_SLAB);
+                output.accept(ChiseledItems.SNOW_WALL);
+                output.accept(ChiseledItems.CUT_SNOW_BRICKS);
+                output.accept(ChiseledItems.CUT_SNOW_BRICK_STAIRS);
+                output.accept(ChiseledItems.CUT_SNOW_BRICK_SLAB);
+                output.accept(ChiseledItems.SNOW_TILES);
+                output.accept(ChiseledItems.SNOW_TILE_STAIRS);
+                output.accept(ChiseledItems.SNOW_TILE_SLAB);
+                output.accept(ChiseledItems.SNOW_TILE_WALL);
+
+                output.accept(ChiseledItems.CUT_POLISHED_CALCITE_BRICKS);
+                output.accept(ChiseledItems.CUT_POLISHED_CALCITE_BRICK_STAIRS);
+                output.accept(ChiseledItems.CUT_POLISHED_CALCITE_BRICK_SLAB);
+
+                output.accept(ChiseledItems.PRISMARINE_BRICK_WALL);
+                output.accept(ChiseledItems.CUT_PRISMARINE_BRICKS);
+                output.accept(ChiseledItems.CUT_PRISMARINE_BRICK_STAIRS);
+                output.accept(ChiseledItems.CUT_PRISMARINE_BRICK_SLAB);
+                output.accept(ChiseledItems.PRISMARINE_TILES);
+                output.accept(ChiseledItems.PRISMARINE_TILE_STAIRS);
+                output.accept(ChiseledItems.PRISMARINE_TILE_SLAB);
+                output.accept(ChiseledItems.PRISMARINE_TILE_WALL);
+
+                output.accept(ChiseledItems.DARK_PRISMARINE_WALL);
+                output.accept(ChiseledItems.DARK_PRISMARINE_BRICKS);
+                output.accept(ChiseledItems.DARK_PRISMARINE_BRICK_STAIRS);
+                output.accept(ChiseledItems.DARK_PRISMARINE_BRICK_SLAB);
+                output.accept(ChiseledItems.DARK_PRISMARINE_BRICK_WALL);
+                output.accept(ChiseledItems.CUT_DARK_PRISMARINE_BRICKS);
+                output.accept(ChiseledItems.CUT_DARK_PRISMARINE_BRICK_STAIRS);
+                output.accept(ChiseledItems.CUT_DARK_PRISMARINE_BRICK_SLAB);
+                output.accept(ChiseledItems.DARK_PRISMARINE_TILES);
+                output.accept(ChiseledItems.DARK_PRISMARINE_TILE_STAIRS);
+                output.accept(ChiseledItems.DARK_PRISMARINE_TILE_SLAB);
+                output.accept(ChiseledItems.DARK_PRISMARINE_TILE_WALL);
+
+                output.accept(ChiseledItems.CRACKED_RED_NETHER_BRICKS);
+                output.accept(ChiseledItems.RED_NETHER_BRICK_FENCE);
+                output.accept(ChiseledItems.CHISELED_RED_NETHER_BRICKS);
+
+                output.accept(ChiseledItems.CUT_POLISHED_BLACKSTONE_BRICKS);
+                output.accept(ChiseledItems.CRACKED_CUT_POLISHED_BLACKSTONE_BRICKS);
+                output.accept(ChiseledItems.CUT_POLISHED_BLACKSTONE_BRICK_STAIRS);
+                output.accept(ChiseledItems.CUT_POLISHED_BLACKSTONE_BRICK_SLAB);
+                output.accept(ChiseledItems.POLISHED_BLACKSTONE_TILES);
+                output.accept(ChiseledItems.CRACKED_POLISHED_BLACKSTONE_TILES);
+                output.accept(ChiseledItems.POLISHED_BLACKSTONE_TILE_STAIRS);
+                output.accept(ChiseledItems.POLISHED_BLACKSTONE_TILE_SLAB);
+                output.accept(ChiseledItems.POLISHED_BLACKSTONE_TILE_WALL);
+
+                output.accept(ChiseledItems.END_STONE_STAIRS);
+                output.accept(ChiseledItems.END_STONE_SLAB);
+                output.accept(ChiseledItems.END_STONE_WALL);
+                output.accept(ChiseledItems.POLISHED_END_STONE);
+                output.accept(ChiseledItems.POLISHED_END_STONE_STAIRS);
+                output.accept(ChiseledItems.POLISHED_END_STONE_SLAB);
+                output.accept(ChiseledItems.POLISHED_END_STONE_WALL);
+                output.accept(ChiseledItems.CRACKED_END_STONE_BRICKS);
+                output.accept(ChiseledItems.CUT_END_STONE_BRICKS);
+                output.accept(ChiseledItems.CRACKED_CUT_END_STONE_BRICKS);
+                output.accept(ChiseledItems.CUT_END_STONE_BRICK_STAIRS);
+                output.accept(ChiseledItems.CUT_END_STONE_BRICK_SLAB);
+                output.accept(ChiseledItems.END_STONE_TILES);
+                output.accept(ChiseledItems.CRACKED_END_STONE_TILES);
+                output.accept(ChiseledItems.END_STONE_TILE_STAIRS);
+                output.accept(ChiseledItems.END_STONE_TILE_SLAB);
+                output.accept(ChiseledItems.END_STONE_TILE_WALL);
+
+                output.accept(ChiseledItems.POLISHED_AMETHYST);
+                output.accept(ChiseledItems.POLISHED_AMETHYST_STAIRS);
+                output.accept(ChiseledItems.POLISHED_AMETHYST_SLAB);
+                output.accept(ChiseledItems.POLISHED_AMETHYST_WALL);
+                output.accept(ChiseledItems.AMETHYST_BRICKS);
+                output.accept(ChiseledItems.AMETHYST_BRICK_STAIRS);
+                output.accept(ChiseledItems.AMETHYST_BRICK_SLAB);
+                output.accept(ChiseledItems.AMETHYST_BRICK_WALL);
+                output.accept(ChiseledItems.CUT_AMETHYST_BRICKS);
+                output.accept(ChiseledItems.CUT_AMETHYST_BRICK_STAIRS);
+                output.accept(ChiseledItems.CUT_AMETHYST_BRICK_SLAB);
+
+                output.accept(ChiseledItems.QUARTZ_WALL);
+                output.accept(ChiseledItems.SMOOTH_QUARTZ_WALL);
+                output.accept(ChiseledItems.QUARTZ_BRICK_STAIRS);
+                output.accept(ChiseledItems.QUARTZ_BRICK_SLAB);
+                output.accept(ChiseledItems.QUARTZ_BRICK_WALL);
+                output.accept(ChiseledItems.CUT_QUARTZ_BRICKS);
+                output.accept(ChiseledItems.CUT_QUARTZ_BRICK_STAIRS);
+                output.accept(ChiseledItems.CUT_QUARTZ_BRICK_SLAB);
+                output.accept(ChiseledItems.QUARTZ_TILES);
+                output.accept(ChiseledItems.QUARTZ_TILE_STAIRS);
+                output.accept(ChiseledItems.QUARTZ_TILE_SLAB);
+                output.accept(ChiseledItems.QUARTZ_TILE_WALL);
 
                 output.accept(ChiseledItems.TERRACOTTA_STAIRS);
                 acceptColoredItems(output, ChiseledItems.DYED_TERRACOTTA_STAIRS);
@@ -138,7 +282,8 @@ public interface ChiseledCreativeModeTabs {
     }
     static void init() {
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.BUILDING_BLOCKS).register(output -> {
-            output.insertAfter(Items.STONE_SLAB, ChiseledItems.STONE_WALL);
+            output.insertAfter(Items.STONE_SLAB,
+                    ChiseledItems.STONE_WALL);
             output.insertAfter(Items.SMOOTH_STONE_SLAB,
                     ChiseledItems.POLISHED_STONE,
                     ChiseledItems.POLISHED_STONE_STAIRS,
@@ -215,7 +360,8 @@ public interface ChiseledCreativeModeTabs {
                     ChiseledItems.CUT_TUFF_BRICK_STAIRS,
                     ChiseledItems.CUT_TUFF_BRICK_SLAB);
 
-            output.insertAfter(Items.BRICKS, ChiseledItems.CRACKED_BRICKS);
+            output.insertAfter(Items.BRICKS,
+                    ChiseledItems.CRACKED_BRICKS);
             output.insertAfter(Items.BRICK_WALL,
                     ChiseledItems.WEATHERED_BRICKS,
                     ChiseledItems.WEATHERED_BRICK_STAIRS,
@@ -238,6 +384,178 @@ public interface ChiseledCreativeModeTabs {
                     ChiseledItems.MUD_TILE_STAIRS,
                     ChiseledItems.MUD_TILE_SLAB,
                     ChiseledItems.MUD_TILE_WALL);
+
+            output.insertAfter(Items.SMOOTH_SANDSTONE_SLAB,
+                    ChiseledItems.SMOOTH_SANDSTONE_WALL);
+            output.insertAfter(Items.CUT_STANDSTONE_SLAB,
+                    ChiseledItems.SMOOTH_SANDSTONE_BRICKS,
+                    ChiseledItems.SMOOTH_SANDSTONE_BRICK_STAIRS,
+                    ChiseledItems.SMOOTH_SANDSTONE_BRICK_SLAB,
+                    ChiseledItems.SMOOTH_SANDSTONE_BRICK_WALL,
+                    ChiseledItems.CUT_SMOOTH_SANDSTONE_BRICKS,
+                    ChiseledItems.CUT_SMOOTH_SANDSTONE_BRICK_STAIRS,
+                    ChiseledItems.CUT_SMOOTH_SANDSTONE_BRICK_SLAB,
+                    ChiseledItems.SMOOTH_SANDSTONE_TILES,
+                    ChiseledItems.SMOOTH_SANDSTONE_TILE_STAIRS,
+                    ChiseledItems.SMOOTH_SANDSTONE_TILE_SLAB,
+                    ChiseledItems.SMOOTH_SANDSTONE_TILE_WALL);
+
+            output.insertAfter(Items.SMOOTH_RED_SANDSTONE_SLAB,
+                    ChiseledItems.SMOOTH_RED_SANDSTONE_WALL);
+            output.insertAfter(Items.CUT_RED_SANDSTONE_SLAB,
+                    ChiseledItems.SMOOTH_RED_SANDSTONE_BRICKS,
+                    ChiseledItems.SMOOTH_RED_SANDSTONE_BRICK_STAIRS,
+                    ChiseledItems.SMOOTH_RED_SANDSTONE_BRICK_SLAB,
+                    ChiseledItems.SMOOTH_RED_SANDSTONE_BRICK_WALL,
+                    ChiseledItems.CUT_SMOOTH_RED_SANDSTONE_BRICKS,
+                    ChiseledItems.CUT_SMOOTH_RED_SANDSTONE_BRICK_STAIRS,
+                    ChiseledItems.CUT_SMOOTH_RED_SANDSTONE_BRICK_SLAB,
+                    ChiseledItems.SMOOTH_RED_SANDSTONE_TILES,
+                    ChiseledItems.SMOOTH_RED_SANDSTONE_TILE_STAIRS,
+                    ChiseledItems.SMOOTH_RED_SANDSTONE_TILE_SLAB,
+                    ChiseledItems.SMOOTH_RED_SANDSTONE_TILE_WALL);
+
+            output.insertAfter(Items.CINNABAR_BRICK_WALL,
+                    ChiseledItems.CUT_CINNABAR_BRICKS,
+                    ChiseledItems.CUT_CINNABAR_BRICK_STAIRS,
+                    ChiseledItems.CUT_CINNABAR_BRICK_SLAB,
+                    ChiseledItems.CINNABAR_TILES,
+                    ChiseledItems.CINNABAR_TILE_STAIRS,
+                    ChiseledItems.CINNABAR_TILE_SLAB,
+                    ChiseledItems.CINNABAR_TILE_WALL);
+
+            output.insertAfter(Items.SULFUR_BRICK_WALL,
+                    ChiseledItems.CUT_SULFUR_BRICKS,
+                    ChiseledItems.CUT_SULFUR_BRICK_STAIRS,
+                    ChiseledItems.CUT_SULFUR_BRICK_SLAB,
+                    ChiseledItems.SULFUR_TILES,
+                    ChiseledItems.SULFUR_TILE_STAIRS,
+                    ChiseledItems.SULFUR_TILE_SLAB,
+                    ChiseledItems.SULFUR_TILE_WALL);
+
+            output.insertAfter(Items.PACKED_ICE,
+                    ChiseledItems.POLISHED_PACKED_ICE,
+                    ChiseledItems.POLISHED_PACKED_ICE_STAIRS,
+                    ChiseledItems.POLISHED_PACKED_ICE_SLAB,
+                    ChiseledItems.POLISHED_PACKED_ICE_WALL,
+                    ChiseledItems.CUT_PACKED_ICE_BRICKS,
+                    ChiseledItems.CUT_PACKED_ICE_BRICK_STAIRS,
+                    ChiseledItems.CUT_PACKED_ICE_BRICK_SLAB);
+
+            output.insertAfter(Items.SNOW_BLOCK,
+                    ChiseledItems.SNOW_STAIRS,
+                    ChiseledItems.SNOW_SLAB,
+                    ChiseledItems.SNOW_WALL);
+            output.insertAfter(Items.SNOW_BRICK_WALL,
+                    ChiseledItems.CUT_SNOW_BRICKS,
+                    ChiseledItems.CUT_SNOW_BRICK_STAIRS,
+                    ChiseledItems.CUT_SNOW_BRICK_SLAB,
+                    ChiseledItems.SNOW_TILES,
+                    ChiseledItems.SNOW_TILE_STAIRS,
+                    ChiseledItems.SNOW_TILE_SLAB,
+                    ChiseledItems.SNOW_TILE_WALL);
+
+            output.insertAfter(Items.POLISHED_CALCITE_BRICK_WALL,
+                    ChiseledItems.CUT_POLISHED_CALCITE_BRICKS,
+                    ChiseledItems.CUT_POLISHED_CALCITE_BRICK_STAIRS,
+                    ChiseledItems.CUT_POLISHED_CALCITE_BRICK_SLAB);
+
+            output.insertAfter(Items.PRISMARINE_BRICK_SLAB,
+                    ChiseledItems.PRISMARINE_BRICK_WALL,
+                    ChiseledItems.CUT_PRISMARINE_BRICKS,
+                    ChiseledItems.CUT_PRISMARINE_BRICK_STAIRS,
+                    ChiseledItems.CUT_PRISMARINE_BRICK_SLAB,
+                    ChiseledItems.PRISMARINE_TILES,
+                    ChiseledItems.PRISMARINE_TILE_STAIRS,
+                    ChiseledItems.PRISMARINE_TILE_SLAB,
+                    ChiseledItems.PRISMARINE_TILE_WALL);
+
+            output.insertAfter(Items.DARK_PRISMARINE_SLAB,
+                    ChiseledItems.DARK_PRISMARINE_WALL,
+                    ChiseledItems.DARK_PRISMARINE_BRICKS,
+                    ChiseledItems.DARK_PRISMARINE_BRICK_STAIRS,
+                    ChiseledItems.DARK_PRISMARINE_BRICK_SLAB,
+                    ChiseledItems.DARK_PRISMARINE_BRICK_WALL,
+                    ChiseledItems.CUT_DARK_PRISMARINE_BRICKS,
+                    ChiseledItems.CUT_DARK_PRISMARINE_BRICK_STAIRS,
+                    ChiseledItems.CUT_DARK_PRISMARINE_BRICK_SLAB,
+                    ChiseledItems.DARK_PRISMARINE_TILES,
+                    ChiseledItems.DARK_PRISMARINE_TILE_STAIRS,
+                    ChiseledItems.DARK_PRISMARINE_TILE_SLAB,
+                    ChiseledItems.DARK_PRISMARINE_TILE_WALL);
+
+            output.insertAfter(Items.RED_NETHER_BRICKS,
+                    ChiseledItems.CRACKED_RED_NETHER_BRICKS);
+            output.insertAfter(Items.RED_NETHER_BRICK_WALL,
+                    ChiseledItems.RED_NETHER_BRICK_FENCE,
+                    ChiseledItems.CHISELED_RED_NETHER_BRICKS);
+
+            output.insertAfter(Items.POLISHED_BLACKSTONE_BRICK_WALL,
+                    ChiseledItems.CUT_POLISHED_BLACKSTONE_BRICKS,
+                    ChiseledItems.CRACKED_CUT_POLISHED_BLACKSTONE_BRICKS,
+                    ChiseledItems.CUT_POLISHED_BLACKSTONE_BRICK_STAIRS,
+                    ChiseledItems.CUT_POLISHED_BLACKSTONE_BRICK_SLAB,
+                    ChiseledItems.POLISHED_BLACKSTONE_TILES,
+                    ChiseledItems.CRACKED_POLISHED_BLACKSTONE_TILES,
+                    ChiseledItems.POLISHED_BLACKSTONE_TILE_STAIRS,
+                    ChiseledItems.POLISHED_BLACKSTONE_TILE_SLAB,
+                    ChiseledItems.POLISHED_BLACKSTONE_TILE_WALL);
+
+            output.insertAfter(Items.END_STONE,
+                    ChiseledItems.END_STONE_STAIRS,
+                    ChiseledItems.END_STONE_SLAB,
+                    ChiseledItems.END_STONE_WALL,
+                    ChiseledItems.POLISHED_END_STONE,
+                    ChiseledItems.POLISHED_END_STONE_STAIRS,
+                    ChiseledItems.POLISHED_END_STONE_SLAB,
+                    ChiseledItems.POLISHED_END_STONE_WALL);
+            output.insertAfter(Items.END_STONE_BRICKS,
+                    ChiseledItems.CRACKED_END_STONE_BRICKS);
+            output.insertAfter(Items.END_STONE_BRICK_WALL,
+                    ChiseledItems.CUT_END_STONE_BRICKS,
+                    ChiseledItems.CRACKED_CUT_END_STONE_BRICKS,
+                    ChiseledItems.CUT_END_STONE_BRICK_STAIRS,
+                    ChiseledItems.CUT_END_STONE_BRICK_SLAB,
+                    ChiseledItems.END_STONE_TILES,
+                    ChiseledItems.CRACKED_END_STONE_TILES,
+                    ChiseledItems.END_STONE_TILE_STAIRS,
+                    ChiseledItems.END_STONE_TILE_SLAB,
+                    ChiseledItems.END_STONE_TILE_WALL);
+
+            output.insertAfter(Items.AMETHYST_BLOCK,
+                    ChiseledItems.POLISHED_AMETHYST,
+                    ChiseledItems.POLISHED_AMETHYST_STAIRS,
+                    ChiseledItems.POLISHED_AMETHYST_SLAB,
+                    ChiseledItems.POLISHED_AMETHYST_WALL,
+                    ChiseledItems.AMETHYST_BRICKS,
+                    ChiseledItems.AMETHYST_BRICK_STAIRS,
+                    ChiseledItems.AMETHYST_BRICK_SLAB,
+                    ChiseledItems.AMETHYST_BRICK_WALL,
+                    ChiseledItems.CUT_AMETHYST_BRICKS,
+                    ChiseledItems.CUT_AMETHYST_BRICK_STAIRS,
+                    ChiseledItems.CUT_AMETHYST_BRICK_SLAB);
+
+            output.insertAfter(Items.QUARTZ_BLOCK,
+                    Items.QUARTZ_STAIRS,
+                    Items.QUARTZ_SLAB,
+                    ChiseledItems.QUARTZ_WALL,
+                    Items.CHISELED_QUARTZ_BLOCK,
+                    Items.SMOOTH_QUARTZ,
+                    Items.SMOOTH_QUARTZ_STAIRS,
+                    Items.SMOOTH_QUARTZ_SLAB,
+                    ChiseledItems.SMOOTH_QUARTZ_WALL,
+                    Items.QUARTZ_PILLAR,
+                    Items.QUARTZ_BRICKS,
+                    ChiseledItems.QUARTZ_BRICK_STAIRS,
+                    ChiseledItems.QUARTZ_BRICK_SLAB,
+                    ChiseledItems.QUARTZ_BRICK_WALL,
+                    ChiseledItems.CUT_QUARTZ_BRICKS,
+                    ChiseledItems.CUT_QUARTZ_BRICK_STAIRS,
+                    ChiseledItems.CUT_QUARTZ_BRICK_SLAB,
+                    ChiseledItems.QUARTZ_TILES,
+                    ChiseledItems.QUARTZ_TILE_STAIRS,
+                    ChiseledItems.QUARTZ_TILE_SLAB,
+                    ChiseledItems.QUARTZ_TILE_WALL);
         });
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.COLORED_BLOCKS).register(output -> {
             output.insertAfter(Items.DYED_TERRACOTTA.pink(), ChiseledItems.TERRACOTTA_STAIRS);

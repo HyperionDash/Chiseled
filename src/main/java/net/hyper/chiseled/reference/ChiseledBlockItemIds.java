@@ -144,9 +144,9 @@ public interface ChiseledBlockItemIds {
     BlockItemId POLISHED_PACKED_ICE_STAIRS = createBlockItemId("polished_packed_ice_stairs");
     BlockItemId POLISHED_PACKED_ICE_SLAB = createBlockItemId("polished_packed_ice_slab");
     BlockItemId POLISHED_PACKED_ICE_WALL = createBlockItemId("polished_packed_ice_wall");
-    BlockItemId CUT_pACKED_ICE_BRICKS = createBlockItemId("cut_packed_ice_bricks");
-    BlockItemId CUT_pACKED_ICE_BRICK_STAIRS = createBlockItemId("cut_packed_ice_brick_stairs");
-    BlockItemId CUT_pACKED_ICE_BRICK_SLAB = createBlockItemId("cut_packed_ice_brick_slab");
+    BlockItemId CUT_PACKED_ICE_BRICKS = createBlockItemId("cut_packed_ice_bricks");
+    BlockItemId CUT_PACKED_ICE_BRICK_STAIRS = createBlockItemId("cut_packed_ice_brick_stairs");
+    BlockItemId CUT_PACKED_ICE_BRICK_SLAB = createBlockItemId("cut_packed_ice_brick_slab");
 
     BlockItemId SNOW_STAIRS = createBlockItemId("snow_stairs");
     BlockItemId SNOW_SLAB = createBlockItemId("snow_slab");
@@ -159,9 +159,9 @@ public interface ChiseledBlockItemIds {
     BlockItemId SNOW_TILE_SLAB = createBlockItemId("snow_tile_slab");
     BlockItemId SNOW_TILE_WALL = createBlockItemId("snow_tile_wall");
 
-    BlockItemId CUT_CALCITE_BRICKS = createBlockItemId("cut_calcite_bricks");
-    BlockItemId CUT_CALCITE_BRICK_STAIRS = createBlockItemId("cut_calcite_brick_stairs");
-    BlockItemId CUT_CALCITE_BRICK_SLAB = createBlockItemId("cut_calcite_brick_slab");
+    BlockItemId CUT_POLISHED_CALCITE_BRICKS = createBlockItemId("cut_polished_calcite_bricks");
+    BlockItemId CUT_POLISHED_CALCITE_BRICK_STAIRS = createBlockItemId("cut_polished_calcite_brick_stairs");
+    BlockItemId CUT_POLISHED_CALCITE_BRICK_SLAB = createBlockItemId("cut_polished_calcite_brick_slab");
 
     BlockItemId PRISMARINE_BRICK_WALL = createBlockItemId("prismarine_brick_wall");
     BlockItemId CUT_PRISMARINE_BRICKS = createBlockItemId("cut_prismarine_bricks");

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "chiseled:block/snow_tiles",
+    "side": "chiseled:block/snow_tiles",
+    "top": "chiseled:block/snow_tiles"
+  }
+}

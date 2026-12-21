@@ -4,6 +4,9 @@ import net.fabricmc.fabric.api.client.datagen.v1.provider.FabricModelProvider;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelGenerators;
+import net.minecraft.client.data.models.model.TextureMapping;
+import net.minecraft.client.resources.model.sprite.Material;
+import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.level.block.Blocks;
 import org.jspecify.annotations.NonNull;
@@ -59,6 +62,75 @@ public class ChiseledModelGen extends FabricModelProvider {
         createStandaloneStairs(MUD_TILE_STAIRS, MUD_TILES, blockModelGenerators);
         createStandaloneSlab(MUD_TILE_SLAB, MUD_TILES, blockModelGenerators);
         createStandaloneWall(MUD_TILE_WALL, MUD_TILES, blockModelGenerators);
+
+        createStandaloneWall(SMOOTH_SANDSTONE_WALL, TextureMapping.getBlockTexture(Blocks.SANDSTONE, "_top"), blockModelGenerators);
+        blockModelGenerators.family(SMOOTH_SANDSTONE_BRICKS).stairs(SMOOTH_SANDSTONE_BRICK_STAIRS).slab(SMOOTH_SANDSTONE_BRICK_SLAB).wall(SMOOTH_SANDSTONE_BRICK_WALL);
+        blockModelGenerators.family(CUT_SMOOTH_SANDSTONE_BRICKS).stairs(CUT_SMOOTH_SANDSTONE_BRICK_STAIRS).slab(CUT_SMOOTH_SANDSTONE_BRICK_SLAB);
+        blockModelGenerators.family(SMOOTH_SANDSTONE_TILES).stairs(SMOOTH_SANDSTONE_TILE_STAIRS).slab(SMOOTH_SANDSTONE_TILE_SLAB).wall(SMOOTH_SANDSTONE_TILE_WALL);
+
+        createStandaloneWall(SMOOTH_RED_SANDSTONE_WALL, TextureMapping.getBlockTexture(Blocks.RED_SANDSTONE, "_top"), blockModelGenerators);
+        blockModelGenerators.family(SMOOTH_RED_SANDSTONE_BRICKS).stairs(SMOOTH_RED_SANDSTONE_BRICK_STAIRS).slab(SMOOTH_RED_SANDSTONE_BRICK_SLAB).wall(SMOOTH_RED_SANDSTONE_BRICK_WALL);
+        blockModelGenerators.family(CUT_SMOOTH_RED_SANDSTONE_BRICKS).stairs(CUT_SMOOTH_RED_SANDSTONE_BRICK_STAIRS).slab(CUT_SMOOTH_RED_SANDSTONE_BRICK_SLAB);
+        blockModelGenerators.family(SMOOTH_RED_SANDSTONE_TILES).stairs(SMOOTH_RED_SANDSTONE_TILE_STAIRS).slab(SMOOTH_RED_SANDSTONE_TILE_SLAB).wall(SMOOTH_RED_SANDSTONE_TILE_WALL);
+
+        blockModelGenerators.family(CUT_CINNABAR_BRICKS).stairs(CUT_CINNABAR_BRICK_STAIRS).slab(CUT_CINNABAR_BRICK_SLAB);
+        blockModelGenerators.family(CINNABAR_TILES).stairs(CINNABAR_TILE_STAIRS).slab(CINNABAR_TILE_SLAB).wall(CINNABAR_TILE_WALL);
+
+        blockModelGenerators.family(CUT_SULFUR_BRICKS).stairs(CUT_SULFUR_BRICK_STAIRS).slab(CUT_SULFUR_BRICK_SLAB);
+        blockModelGenerators.family(SULFUR_TILES).stairs(SULFUR_TILE_STAIRS).slab(SULFUR_TILE_SLAB).wall(SULFUR_TILE_WALL);
+
+        blockModelGenerators.family(POLISHED_PACKED_ICE).stairs(POLISHED_PACKED_ICE_STAIRS).wall(POLISHED_PACKED_ICE_WALL);
+        blockModelGenerators.createDoubleSlab(POLISHED_PACKED_ICE, POLISHED_PACKED_ICE_SLAB);
+        blockModelGenerators.family(CUT_PACKED_ICE_BRICKS).stairs(CUT_PACKED_ICE_BRICK_STAIRS).slab(CUT_PACKED_ICE_BRICK_SLAB);
+
+        createStandaloneStairs(SNOW_STAIRS, new Material(Identifier.withDefaultNamespace("block/snow")), blockModelGenerators);
+        createStandaloneSlab(SNOW_SLAB, Blocks.SNOW_BLOCK, new Material(Identifier.withDefaultNamespace("block/snow")), blockModelGenerators);
+        createStandaloneWall(SNOW_WALL, new Material(Identifier.withDefaultNamespace("block/snow")), blockModelGenerators);
+        blockModelGenerators.family(CUT_SNOW_BRICKS).stairs(CUT_SNOW_BRICK_STAIRS).slab(CUT_SNOW_BRICK_SLAB);
+        blockModelGenerators.family(SNOW_TILES).stairs(SNOW_TILE_STAIRS).slab(SNOW_TILE_SLAB).wall(SNOW_TILE_WALL);
+
+        blockModelGenerators.family(CUT_POLISHED_CALCITE_BRICKS).stairs(CUT_POLISHED_CALCITE_BRICK_STAIRS).slab(CUT_POLISHED_CALCITE_BRICK_SLAB);
+
+        createStandaloneWall(PRISMARINE_BRICK_WALL, Blocks.PRISMARINE_BRICKS, blockModelGenerators);
+        blockModelGenerators.family(CUT_PRISMARINE_BRICKS).stairs(CUT_PRISMARINE_BRICK_STAIRS).slab(CUT_PRISMARINE_BRICK_SLAB);
+        blockModelGenerators.family(PRISMARINE_TILES).stairs(PRISMARINE_TILE_STAIRS).slab(PRISMARINE_TILE_SLAB).wall(PRISMARINE_TILE_WALL);
+
+        createStandaloneWall(DARK_PRISMARINE_WALL, Blocks.DARK_PRISMARINE, blockModelGenerators);
+        blockModelGenerators.family(DARK_PRISMARINE_BRICKS).stairs(DARK_PRISMARINE_BRICK_STAIRS).slab(DARK_PRISMARINE_BRICK_SLAB).wall(DARK_PRISMARINE_BRICK_WALL);
+        blockModelGenerators.family(CUT_DARK_PRISMARINE_BRICKS).stairs(CUT_DARK_PRISMARINE_BRICK_STAIRS).slab(CUT_DARK_PRISMARINE_BRICK_SLAB);
+        blockModelGenerators.family(DARK_PRISMARINE_TILES).stairs(DARK_PRISMARINE_TILE_STAIRS).slab(DARK_PRISMARINE_TILE_SLAB).wall(DARK_PRISMARINE_TILE_WALL);
+
+        blockModelGenerators.createTrivialCube(CRACKED_RED_NETHER_BRICKS);
+        createStandaloneFence(RED_NETHER_BRICK_FENCE, Blocks.RED_NETHER_BRICKS, blockModelGenerators);
+        blockModelGenerators.createTrivialCube(CHISELED_RED_NETHER_BRICKS);
+
+        blockModelGenerators.family(CUT_POLISHED_BLACKSTONE_BRICKS).stairs(CUT_POLISHED_BLACKSTONE_BRICK_STAIRS).slab(CUT_POLISHED_BLACKSTONE_BRICK_SLAB);
+        blockModelGenerators.createTrivialCube(CRACKED_CUT_POLISHED_BLACKSTONE_BRICKS);
+        blockModelGenerators.family(POLISHED_BLACKSTONE_TILES).stairs(POLISHED_BLACKSTONE_TILE_STAIRS).slab(POLISHED_BLACKSTONE_TILE_SLAB).wall(POLISHED_BLACKSTONE_TILE_WALL);
+        blockModelGenerators.createTrivialCube(CRACKED_POLISHED_BLACKSTONE_TILES);
+
+        createStandaloneStairs(END_STONE_STAIRS, Blocks.END_STONE, blockModelGenerators);
+        createStandaloneSlab(END_STONE_SLAB, Blocks.END_STONE, blockModelGenerators);
+        createStandaloneWall(END_STONE_WALL, Blocks.END_STONE, blockModelGenerators);
+        blockModelGenerators.family(POLISHED_END_STONE).stairs(POLISHED_END_STONE_STAIRS).slab(POLISHED_END_STONE_SLAB).wall(POLISHED_END_STONE_WALL);
+        blockModelGenerators.createTrivialCube(CRACKED_END_STONE_BRICKS);
+        blockModelGenerators.family(CUT_END_STONE_BRICKS).stairs(CUT_END_STONE_BRICK_STAIRS).slab(CUT_END_STONE_BRICK_SLAB);
+        blockModelGenerators.createTrivialCube(CRACKED_CUT_END_STONE_BRICKS);
+        blockModelGenerators.family(END_STONE_TILES).stairs(END_STONE_TILE_STAIRS).slab(END_STONE_TILE_SLAB).wall(END_STONE_TILE_WALL);
+        blockModelGenerators.createTrivialCube(CRACKED_END_STONE_TILES);
+
+        createStandaloneWall(QUARTZ_WALL, TextureMapping.getBlockTexture(Blocks.QUARTZ_BLOCK, "_side"), blockModelGenerators);
+        createStandaloneWall(SMOOTH_QUARTZ_WALL, TextureMapping.getBlockTexture(Blocks.QUARTZ_BLOCK, "_bottom"), blockModelGenerators);
+        createStandaloneStairs(QUARTZ_BRICK_STAIRS, Blocks.QUARTZ_BRICKS, blockModelGenerators);
+        createStandaloneSlab(QUARTZ_BRICK_SLAB, Blocks.QUARTZ_BRICKS, blockModelGenerators);
+        createStandaloneWall(QUARTZ_BRICK_WALL, Blocks.QUARTZ_BRICKS, blockModelGenerators);
+        blockModelGenerators.family(CUT_QUARTZ_BRICKS).stairs(CUT_QUARTZ_BRICK_STAIRS).slab(CUT_QUARTZ_BRICK_SLAB);
+        blockModelGenerators.family(QUARTZ_TILES).stairs(QUARTZ_TILE_STAIRS).slab(QUARTZ_TILE_SLAB).wall(QUARTZ_TILE_WALL);
+
+        blockModelGenerators.family(POLISHED_AMETHYST).stairs(POLISHED_AMETHYST_STAIRS).wall(POLISHED_AMETHYST_WALL);
+        blockModelGenerators.createDoubleSlab(POLISHED_AMETHYST, POLISHED_AMETHYST_SLAB);
+        blockModelGenerators.family(AMETHYST_BRICKS).stairs(AMETHYST_BRICK_STAIRS).slab(AMETHYST_BRICK_SLAB).wall(AMETHYST_BRICK_WALL);
+        blockModelGenerators.family(CUT_AMETHYST_BRICKS).stairs(CUT_AMETHYST_BRICK_STAIRS).slab(CUT_AMETHYST_BRICK_SLAB);
 
         blockModelGenerators.family(TERRACOTTA_BRICKS).stairs(TERRACOTTA_BRICK_STAIRS).slab(TERRACOTTA_BRICK_SLAB).wall(TERRACOTTA_BRICK_WALL);
         createStandaloneStairs(TERRACOTTA_STAIRS, Blocks.TERRACOTTA, blockModelGenerators);

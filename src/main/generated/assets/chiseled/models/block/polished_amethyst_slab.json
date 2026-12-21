@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "chiseled:block/polished_amethyst",
+    "side": "chiseled:block/polished_amethyst_slab_side",
+    "top": "chiseled:block/polished_amethyst"
+  }
+}

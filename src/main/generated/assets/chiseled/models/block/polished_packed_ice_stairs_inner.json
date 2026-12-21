@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "chiseled:block/polished_packed_ice",
+    "side": "chiseled:block/polished_packed_ice",
+    "top": "chiseled:block/polished_packed_ice"
+  }
+}

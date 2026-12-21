@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "chiseled:block/snow_tile_slab"
+    },
+    "type=double": {
+      "model": "chiseled:block/snow_tiles"
+    },
+    "type=top": {
+      "model": "chiseled:block/snow_tile_slab_top"
+    }
+  }
+}

@@ -132,6 +132,150 @@ public class ChiseledLangGen extends FabricLanguageProvider {
         addSimpleTranslation(ChiseledBlocks.MUD_TILE_SLAB);
         addSimpleTranslation(ChiseledBlocks.MUD_TILE_WALL);
 
+        addSimpleTranslation(ChiseledBlocks.SMOOTH_SANDSTONE_WALL);
+        addSimpleTranslation(ChiseledBlocks.SMOOTH_SANDSTONE_BRICKS);
+        addSimpleTranslation(ChiseledBlocks.SMOOTH_SANDSTONE_BRICK_STAIRS);
+        addSimpleTranslation(ChiseledBlocks.SMOOTH_SANDSTONE_BRICK_SLAB);
+        addSimpleTranslation(ChiseledBlocks.SMOOTH_SANDSTONE_BRICK_WALL);
+        addSimpleTranslation(ChiseledBlocks.CUT_SMOOTH_SANDSTONE_BRICKS);
+        addSimpleTranslation(ChiseledBlocks.CUT_SMOOTH_SANDSTONE_BRICK_STAIRS);
+        addSimpleTranslation(ChiseledBlocks.CUT_SMOOTH_SANDSTONE_BRICK_SLAB);
+        addSimpleTranslation(ChiseledBlocks.SMOOTH_SANDSTONE_TILES);
+        addSimpleTranslation(ChiseledBlocks.SMOOTH_SANDSTONE_TILE_STAIRS);
+        addSimpleTranslation(ChiseledBlocks.SMOOTH_SANDSTONE_TILE_SLAB);
+        addSimpleTranslation(ChiseledBlocks.SMOOTH_SANDSTONE_TILE_WALL);
+
+        addSimpleTranslation(ChiseledBlocks.SMOOTH_RED_SANDSTONE_WALL);
+        addSimpleTranslation(ChiseledBlocks.SMOOTH_RED_SANDSTONE_BRICKS);
+        addSimpleTranslation(ChiseledBlocks.SMOOTH_RED_SANDSTONE_BRICK_STAIRS);
+        addSimpleTranslation(ChiseledBlocks.SMOOTH_RED_SANDSTONE_BRICK_SLAB);
+        addSimpleTranslation(ChiseledBlocks.SMOOTH_RED_SANDSTONE_BRICK_WALL);
+        addSimpleTranslation(ChiseledBlocks.CUT_SMOOTH_RED_SANDSTONE_BRICKS);
+        addSimpleTranslation(ChiseledBlocks.CUT_SMOOTH_RED_SANDSTONE_BRICK_STAIRS);
+        addSimpleTranslation(ChiseledBlocks.CUT_SMOOTH_RED_SANDSTONE_BRICK_SLAB);
+        addSimpleTranslation(ChiseledBlocks.SMOOTH_RED_SANDSTONE_TILES);
+        addSimpleTranslation(ChiseledBlocks.SMOOTH_RED_SANDSTONE_TILE_STAIRS);
+        addSimpleTranslation(ChiseledBlocks.SMOOTH_RED_SANDSTONE_TILE_SLAB);
+        addSimpleTranslation(ChiseledBlocks.SMOOTH_RED_SANDSTONE_TILE_WALL);
+
+        addSimpleTranslation(ChiseledBlocks.CUT_CINNABAR_BRICKS);
+        addSimpleTranslation(ChiseledBlocks.CUT_CINNABAR_BRICK_STAIRS);
+        addSimpleTranslation(ChiseledBlocks.CUT_CINNABAR_BRICK_SLAB);
+        addSimpleTranslation(ChiseledBlocks.CINNABAR_TILES);
+        addSimpleTranslation(ChiseledBlocks.CINNABAR_TILE_STAIRS);
+        addSimpleTranslation(ChiseledBlocks.CINNABAR_TILE_SLAB);
+        addSimpleTranslation(ChiseledBlocks.CINNABAR_TILE_WALL);
+
+        addSimpleTranslation(ChiseledBlocks.CUT_SULFUR_BRICKS);
+        addSimpleTranslation(ChiseledBlocks.CUT_SULFUR_BRICK_STAIRS);
+        addSimpleTranslation(ChiseledBlocks.CUT_SULFUR_BRICK_SLAB);
+        addSimpleTranslation(ChiseledBlocks.SULFUR_TILES);
+        addSimpleTranslation(ChiseledBlocks.SULFUR_TILE_STAIRS);
+        addSimpleTranslation(ChiseledBlocks.SULFUR_TILE_SLAB);
+        addSimpleTranslation(ChiseledBlocks.SULFUR_TILE_WALL);
+
+        addSimpleTranslation(ChiseledBlocks.POLISHED_PACKED_ICE);
+        addSimpleTranslation(ChiseledBlocks.POLISHED_PACKED_ICE_STAIRS);
+        addSimpleTranslation(ChiseledBlocks.POLISHED_PACKED_ICE_SLAB);
+        addSimpleTranslation(ChiseledBlocks.POLISHED_PACKED_ICE_WALL);
+        addSimpleTranslation(ChiseledBlocks.CUT_PACKED_ICE_BRICKS);
+        addSimpleTranslation(ChiseledBlocks.CUT_PACKED_ICE_BRICK_STAIRS);
+        addSimpleTranslation(ChiseledBlocks.CUT_PACKED_ICE_BRICK_SLAB);
+
+        addSimpleTranslation(ChiseledBlocks.SNOW_STAIRS);
+        addSimpleTranslation(ChiseledBlocks.SNOW_SLAB);
+        addSimpleTranslation(ChiseledBlocks.SNOW_WALL);
+        addSimpleTranslation(ChiseledBlocks.CUT_SNOW_BRICKS);
+        addSimpleTranslation(ChiseledBlocks.CUT_SNOW_BRICK_STAIRS);
+        addSimpleTranslation(ChiseledBlocks.CUT_SNOW_BRICK_SLAB);
+        addSimpleTranslation(ChiseledBlocks.SNOW_TILES);
+        addSimpleTranslation(ChiseledBlocks.SNOW_TILE_STAIRS);
+        addSimpleTranslation(ChiseledBlocks.SNOW_TILE_SLAB);
+        addSimpleTranslation(ChiseledBlocks.SNOW_TILE_WALL);
+
+        addSimpleTranslation(ChiseledBlocks.CUT_POLISHED_CALCITE_BRICKS);
+        addSimpleTranslation(ChiseledBlocks.CUT_POLISHED_CALCITE_BRICK_STAIRS);
+        addSimpleTranslation(ChiseledBlocks.CUT_POLISHED_CALCITE_BRICK_SLAB);
+
+        addSimpleTranslation(ChiseledBlocks.PRISMARINE_BRICK_WALL);
+        addSimpleTranslation(ChiseledBlocks.CUT_PRISMARINE_BRICKS);
+        addSimpleTranslation(ChiseledBlocks.CUT_PRISMARINE_BRICK_STAIRS);
+        addSimpleTranslation(ChiseledBlocks.CUT_PRISMARINE_BRICK_SLAB);
+        addSimpleTranslation(ChiseledBlocks.PRISMARINE_TILES);
+        addSimpleTranslation(ChiseledBlocks.PRISMARINE_TILE_STAIRS);
+        addSimpleTranslation(ChiseledBlocks.PRISMARINE_TILE_SLAB);
+        addSimpleTranslation(ChiseledBlocks.PRISMARINE_TILE_WALL);
+
+        addSimpleTranslation(ChiseledBlocks.DARK_PRISMARINE_WALL);
+        addSimpleTranslation(ChiseledBlocks.DARK_PRISMARINE_BRICKS);
+        addSimpleTranslation(ChiseledBlocks.DARK_PRISMARINE_BRICK_STAIRS);
+        addSimpleTranslation(ChiseledBlocks.DARK_PRISMARINE_BRICK_SLAB);
+        addSimpleTranslation(ChiseledBlocks.DARK_PRISMARINE_BRICK_WALL);
+        addSimpleTranslation(ChiseledBlocks.CUT_DARK_PRISMARINE_BRICKS);
+        addSimpleTranslation(ChiseledBlocks.CUT_DARK_PRISMARINE_BRICK_STAIRS);
+        addSimpleTranslation(ChiseledBlocks.CUT_DARK_PRISMARINE_BRICK_SLAB);
+        addSimpleTranslation(ChiseledBlocks.DARK_PRISMARINE_TILES);
+        addSimpleTranslation(ChiseledBlocks.DARK_PRISMARINE_TILE_STAIRS);
+        addSimpleTranslation(ChiseledBlocks.DARK_PRISMARINE_TILE_SLAB);
+        addSimpleTranslation(ChiseledBlocks.DARK_PRISMARINE_TILE_WALL);
+
+        addSimpleTranslation(ChiseledBlocks.CRACKED_RED_NETHER_BRICKS);
+        addSimpleTranslation(ChiseledBlocks.RED_NETHER_BRICK_FENCE);
+        addSimpleTranslation(ChiseledBlocks.CHISELED_RED_NETHER_BRICKS);
+
+        addSimpleTranslation(ChiseledBlocks.CUT_POLISHED_BLACKSTONE_BRICKS);
+        addSimpleTranslation(ChiseledBlocks.CRACKED_CUT_POLISHED_BLACKSTONE_BRICKS);
+        addSimpleTranslation(ChiseledBlocks.CUT_POLISHED_BLACKSTONE_BRICK_STAIRS);
+        addSimpleTranslation(ChiseledBlocks.CUT_POLISHED_BLACKSTONE_BRICK_SLAB);
+        addSimpleTranslation(ChiseledBlocks.POLISHED_BLACKSTONE_TILES);
+        addSimpleTranslation(ChiseledBlocks.CRACKED_POLISHED_BLACKSTONE_TILES);
+        addSimpleTranslation(ChiseledBlocks.POLISHED_BLACKSTONE_TILE_STAIRS);
+        addSimpleTranslation(ChiseledBlocks.POLISHED_BLACKSTONE_TILE_SLAB);
+        addSimpleTranslation(ChiseledBlocks.POLISHED_BLACKSTONE_TILE_WALL);
+
+        addSimpleTranslation(ChiseledBlocks.END_STONE_STAIRS);
+        addSimpleTranslation(ChiseledBlocks.END_STONE_SLAB);
+        addSimpleTranslation(ChiseledBlocks.END_STONE_WALL);
+        addSimpleTranslation(ChiseledBlocks.POLISHED_END_STONE);
+        addSimpleTranslation(ChiseledBlocks.POLISHED_END_STONE_STAIRS);
+        addSimpleTranslation(ChiseledBlocks.POLISHED_END_STONE_SLAB);
+        addSimpleTranslation(ChiseledBlocks.POLISHED_END_STONE_WALL);
+        addSimpleTranslation(ChiseledBlocks.CRACKED_END_STONE_BRICKS);
+        addSimpleTranslation(ChiseledBlocks.CUT_END_STONE_BRICKS);
+        addSimpleTranslation(ChiseledBlocks.CRACKED_CUT_END_STONE_BRICKS);
+        addSimpleTranslation(ChiseledBlocks.CUT_END_STONE_BRICK_STAIRS);
+        addSimpleTranslation(ChiseledBlocks.CUT_END_STONE_BRICK_SLAB);
+        addSimpleTranslation(ChiseledBlocks.END_STONE_TILES);
+        addSimpleTranslation(ChiseledBlocks.CRACKED_END_STONE_TILES);
+        addSimpleTranslation(ChiseledBlocks.END_STONE_TILE_STAIRS);
+        addSimpleTranslation(ChiseledBlocks.END_STONE_TILE_SLAB);
+        addSimpleTranslation(ChiseledBlocks.END_STONE_TILE_WALL);
+
+        addSimpleTranslation(ChiseledBlocks.POLISHED_AMETHYST);
+        addSimpleTranslation(ChiseledBlocks.POLISHED_AMETHYST_STAIRS);
+        addSimpleTranslation(ChiseledBlocks.POLISHED_AMETHYST_SLAB);
+        addSimpleTranslation(ChiseledBlocks.POLISHED_AMETHYST_WALL);
+        addSimpleTranslation(ChiseledBlocks.AMETHYST_BRICKS);
+        addSimpleTranslation(ChiseledBlocks.AMETHYST_BRICK_STAIRS);
+        addSimpleTranslation(ChiseledBlocks.AMETHYST_BRICK_SLAB);
+        addSimpleTranslation(ChiseledBlocks.AMETHYST_BRICK_WALL);
+        addSimpleTranslation(ChiseledBlocks.CUT_AMETHYST_BRICKS);
+        addSimpleTranslation(ChiseledBlocks.CUT_AMETHYST_BRICK_STAIRS);
+        addSimpleTranslation(ChiseledBlocks.CUT_AMETHYST_BRICK_SLAB);
+
+        addSimpleTranslation(ChiseledBlocks.QUARTZ_WALL);
+        addSimpleTranslation(ChiseledBlocks.SMOOTH_QUARTZ_WALL);
+        addSimpleTranslation(ChiseledBlocks.QUARTZ_BRICK_STAIRS);
+        addSimpleTranslation(ChiseledBlocks.QUARTZ_BRICK_SLAB);
+        addSimpleTranslation(ChiseledBlocks.QUARTZ_BRICK_WALL);
+        addSimpleTranslation(ChiseledBlocks.CUT_QUARTZ_BRICKS);
+        addSimpleTranslation(ChiseledBlocks.CUT_QUARTZ_BRICK_STAIRS);
+        addSimpleTranslation(ChiseledBlocks.CUT_QUARTZ_BRICK_SLAB);
+        addSimpleTranslation(ChiseledBlocks.QUARTZ_TILES);
+        addSimpleTranslation(ChiseledBlocks.QUARTZ_TILE_STAIRS);
+        addSimpleTranslation(ChiseledBlocks.QUARTZ_TILE_SLAB);
+        addSimpleTranslation(ChiseledBlocks.QUARTZ_TILE_WALL);
+
         addSimpleTranslation(ChiseledBlocks.TERRACOTTA_STAIRS);
         addSimpleTranslation(ChiseledBlocks.TERRACOTTA_SLAB);
         addSimpleTranslation(ChiseledBlocks.TERRACOTTA_WALL);

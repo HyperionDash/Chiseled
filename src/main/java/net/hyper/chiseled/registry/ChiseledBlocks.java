@@ -1,10 +1,9 @@
 package net.hyper.chiseled.registry;
 
+import net.hyper.chiseled.content.block.*;
 import net.hyper.chiseled.reference.ChiseledBlockItemIds;
 import net.minecraft.references.BlockItemId;
-import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.block.ColorCollection;
+import net.minecraft.world.level.block.*;
 
 import static net.hyper.silliestlib.utils.SilliestLibRegUtils.*;
 
@@ -219,17 +218,17 @@ public interface ChiseledBlocks {
     Block END_STONE_TILE_SLAB = regSlabBlock(ChiseledBlockItemIds.END_STONE_TILE_SLAB, Blocks.END_STONE_BRICK_SLAB);
     Block END_STONE_TILE_WALL = regWallBlock(ChiseledBlockItemIds.END_STONE_TILE_WALL, Blocks.END_STONE_BRICK_WALL);
 
-    Block POLISHED_AMETHYST = regBlock(ChiseledBlockItemIds.POLISHED_AMETHYST, Blocks.AMETHYST_BLOCK.properties().strength(1.75F));
-    Block POLISHED_AMETHYST_STAIRS = regStairBlock(ChiseledBlockItemIds.POLISHED_AMETHYST_STAIRS, POLISHED_AMETHYST);
-    Block POLISHED_AMETHYST_SLAB = regSlabBlock(ChiseledBlockItemIds.POLISHED_AMETHYST_SLAB, Blocks.AMETHYST_BLOCK, 1.75F);
-    Block POLISHED_AMETHYST_WALL = regWallBlock(ChiseledBlockItemIds.POLISHED_AMETHYST_WALL, Blocks.AMETHYST_BLOCK.properties().strength(1.75F));
-    Block AMETHYST_BRICKS = regBlock(ChiseledBlockItemIds.AMETHYST_BRICKS, Blocks.AMETHYST_BLOCK.properties().strength(1.75F));
-    Block AMETHYST_BRICK_STAIRS = regStairBlock(ChiseledBlockItemIds.AMETHYST_BRICK_STAIRS, AMETHYST_BRICKS);
-    Block AMETHYST_BRICK_SLAB = regSlabBlock(ChiseledBlockItemIds.AMETHYST_BRICK_SLAB, Blocks.AMETHYST_BLOCK, 1.75F);
-    Block AMETHYST_BRICK_WALL = regWallBlock(ChiseledBlockItemIds.AMETHYST_BRICK_WALL, Blocks.AMETHYST_BLOCK.properties().strength(1.75F));
-    Block CUT_AMETHYST_BRICKS = regBlock(ChiseledBlockItemIds.CUT_AMETHYST_BRICKS, Blocks.AMETHYST_BLOCK.properties().strength(1.75F));
-    Block CUT_AMETHYST_BRICK_STAIRS = regStairBlock(ChiseledBlockItemIds.CUT_AMETHYST_BRICK_STAIRS, CUT_AMETHYST_BRICKS);
-    Block CUT_AMETHYST_BRICK_SLAB = regSlabBlock(ChiseledBlockItemIds.CUT_AMETHYST_BRICK_SLAB, Blocks.AMETHYST_BLOCK, 1.75F);
+    Block POLISHED_AMETHYST = regAmethystBlock(ChiseledBlockItemIds.POLISHED_AMETHYST, Blocks.AMETHYST_BLOCK);
+    Block POLISHED_AMETHYST_STAIRS = regAmethystStairBlock(ChiseledBlockItemIds.POLISHED_AMETHYST_STAIRS, POLISHED_AMETHYST);
+    Block POLISHED_AMETHYST_SLAB = regAmethystSlabBlock(ChiseledBlockItemIds.POLISHED_AMETHYST_SLAB, Blocks.AMETHYST_BLOCK);
+    Block POLISHED_AMETHYST_WALL = regAmethystWallBlock(ChiseledBlockItemIds.POLISHED_AMETHYST_WALL, Blocks.AMETHYST_BLOCK);
+    Block AMETHYST_BRICKS = regAmethystBlock(ChiseledBlockItemIds.AMETHYST_BRICKS, Blocks.AMETHYST_BLOCK);
+    Block AMETHYST_BRICK_STAIRS = regAmethystStairBlock(ChiseledBlockItemIds.AMETHYST_BRICK_STAIRS, AMETHYST_BRICKS);
+    Block AMETHYST_BRICK_SLAB = regAmethystSlabBlock(ChiseledBlockItemIds.AMETHYST_BRICK_SLAB, Blocks.AMETHYST_BLOCK);
+    Block AMETHYST_BRICK_WALL = regAmethystWallBlock(ChiseledBlockItemIds.AMETHYST_BRICK_WALL, Blocks.AMETHYST_BLOCK);
+    Block CUT_AMETHYST_BRICKS = regAmethystBlock(ChiseledBlockItemIds.CUT_AMETHYST_BRICKS, Blocks.AMETHYST_BLOCK);
+    Block CUT_AMETHYST_BRICK_STAIRS = regAmethystStairBlock(ChiseledBlockItemIds.CUT_AMETHYST_BRICK_STAIRS, CUT_AMETHYST_BRICKS);
+    Block CUT_AMETHYST_BRICK_SLAB = regAmethystSlabBlock(ChiseledBlockItemIds.CUT_AMETHYST_BRICK_SLAB, Blocks.AMETHYST_BLOCK);
 
     Block QUARTZ_WALL = regWallBlock(ChiseledBlockItemIds.QUARTZ_WALL, Blocks.QUARTZ_BLOCK);
     Block SMOOTH_QUARTZ_WALL = regWallBlock(ChiseledBlockItemIds.SMOOTH_QUARTZ_WALL, Blocks.SMOOTH_QUARTZ);
@@ -260,6 +259,18 @@ public interface ChiseledBlocks {
     ColorCollection<Block> DYED_TERRACOTTA_WALL = regDyedWallBlocks(ChiseledBlockItemIds.DYED_TERRACOTTA_WALL, Blocks.DYED_TERRACOTTA);
     ColorCollection<Block> CONCRETE_WALL = regDyedWallBlocks(ChiseledBlockItemIds.CONCRETE_WALL, Blocks.CONCRETE);
 
+    static Block regAmethystBlock(BlockItemId id, Block baseBlock) {
+        return regBlock(id, AmethystBlock::new, baseBlock.properties().strength(1.75F));
+    }
+    static Block regAmethystStairBlock(BlockItemId id, Block baseBlock) {
+        return regBlock(id, p -> new AmethystStairBlock(baseBlock.defaultBlockState(), p), baseBlock.properties().isViewBlocking(Blocks.NEAR_PLANE_INTERSECTS_OUTLINE).strength(1.75F));
+    }
+    static Block regAmethystSlabBlock(BlockItemId id, Block baseBlock) {
+        return regBlock(id, AmethystSlabBlock::new, baseBlock.properties().isViewBlocking(Blocks.NEAR_PLANE_INTERSECTS_OUTLINE).strength(1.75F));
+    }
+    static Block regAmethystWallBlock(BlockItemId id, Block baseBlock) {
+        return regBlock(id, AmethystWallBlock::new, baseBlock.properties().forceSolidOn().strength(1.75F));
+    }
     private static ColorCollection<Block> regDyedBlocks(ColorCollection<BlockItemId> ids, ColorCollection<Block> baseBlock) {
         return ColorCollection.zipMap(ColorCollection.VALUES, ids, (color, id) -> regBlock(id, baseBlock.pick(color)));
     }

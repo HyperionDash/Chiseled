@@ -42,13 +42,13 @@ public interface ChiseledBlockTransformers {
         addCrackingTransformer(Blocks.DEEPSLATE_TILES, Blocks.CRACKED_DEEPSLATE_TILES, SoundEvents.DEEPSLATE_BRICKS);
         addCrackingTransformer(Blocks.BRICKS, ChiseledBlocks.CRACKED_BRICKS, SoundEvents.STONE);
         addCrackingTransformer(Blocks.NETHER_BRICKS, Blocks.CRACKED_NETHER_BRICKS, SoundEvents.NETHER_BRICKS);
-        //addCrackingTransformer(Blocks.RED_NETHER_BRICKS, ChiseledBlocks.CRACKED_RED_NETHER_BRICKS, SoundEvents.NETHER_BRICKS_BREAK);
+        addCrackingTransformer(Blocks.RED_NETHER_BRICKS, ChiseledBlocks.CRACKED_RED_NETHER_BRICKS, SoundEvents.NETHER_BRICKS);
         addCrackingTransformer(Blocks.POLISHED_BLACKSTONE_BRICKS, Blocks.CRACKED_POLISHED_BLACKSTONE_BRICKS, SoundEvents.STONE);
-        //addCrackingTransformer(ChiseledBlocks.CUT_POLISHED_BLACKSTONE_BRICKS, ChiseledBlocks.CRACKED_CUT_POLISHED_BLACKSTONE_BRICKS);
-        //addCrackingTransformer(ChiseledBlocks.POLISHED_BLACKSTONE_TILES, ChiseledBlocks.CRACKED_POLISHED_BLACKSTONE_TILES);
-        //addCrackingTransformer(Blocks.END_STONE_BRICKS, ChiseledBlocks.CRACKED_END_STONE_BRICKS);
-        //addCrackingTransformer(ChiseledBlocks.CUT_END_STONE_BRICKS, ChiseledBlocks.CRACKED_CUT_END_STONE_BRICKS);
-        //addCrackingTransformer(ChiseledBlocks.END_STONE_TILES, ChiseledBlocks.CRACKED_END_STONE_TILES);
+        addCrackingTransformer(ChiseledBlocks.CUT_POLISHED_BLACKSTONE_BRICKS, ChiseledBlocks.CRACKED_CUT_POLISHED_BLACKSTONE_BRICKS, SoundEvents.STONE);
+        addCrackingTransformer(ChiseledBlocks.POLISHED_BLACKSTONE_TILES, ChiseledBlocks.CRACKED_POLISHED_BLACKSTONE_TILES, SoundEvents.STONE);
+        addCrackingTransformer(Blocks.END_STONE_BRICKS, ChiseledBlocks.CRACKED_END_STONE_BRICKS, SoundEvents.STONE);
+        addCrackingTransformer(ChiseledBlocks.CUT_END_STONE_BRICKS, ChiseledBlocks.CRACKED_CUT_END_STONE_BRICKS, SoundEvents.STONE);
+        addCrackingTransformer(ChiseledBlocks.END_STONE_TILES, ChiseledBlocks.CRACKED_END_STONE_TILES, SoundEvents.STONE);
         addCrackingTransformer(Blocks.AMETHYST_BLOCK, Blocks.BUDDING_AMETHYST, SoundEvents.AMETHYST_BLOCK, ChiseledConfig.crackableAmethyst);
         addCrackingTransformer(Blocks.ICE, Blocks.BRITTLE_ICE, SoundEvents.ICE, ChiseledConfig.crackableIce);
     }

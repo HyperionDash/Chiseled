@@ -5,7 +5,9 @@ import net.fabricmc.fabric.api.datagen.v1.provider.FabricBlockLootSubProvider;
 import net.hyper.chiseled.registry.ChiseledBlocks;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.world.item.DyeColor;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -157,9 +159,8 @@ public class ChiseledBlockLootGen extends FabricBlockLootSubProvider {
         dropSelf(ChiseledBlocks.CUT_PACKED_ICE_BRICK_STAIRS);
         dropSlab(ChiseledBlocks.CUT_PACKED_ICE_BRICK_SLAB);
 
-        dropSelf(ChiseledBlocks.SNOW_STAIRS);
-        dropSlab(ChiseledBlocks.SNOW_SLAB);
-        dropSelf(ChiseledBlocks.SNOW_WALL);
+        add(ChiseledBlocks.SNOW_STAIRS, block -> createSingleItemTableWithSilkTouch(block, Items.SNOWBALL, ContextIntProviders.exactly(4)));
+        add(ChiseledBlocks.SNOW_WALL, block -> createSingleItemTableWithSilkTouch(block, Items.SNOWBALL, ContextIntProviders.exactly(4)));
         dropSelf(ChiseledBlocks.CUT_SNOW_BRICKS);
         dropSelf(ChiseledBlocks.CUT_SNOW_BRICK_STAIRS);
         dropSlab(ChiseledBlocks.CUT_SNOW_BRICK_SLAB);

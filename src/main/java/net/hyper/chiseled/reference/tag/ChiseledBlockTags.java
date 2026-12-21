@@ -11,4 +11,8 @@ public interface ChiseledBlockTags {
     TagKey<Block> WALLS = createBlockTag("walls");
     TagKey<Block> CHAINS = createBlockTag("chains");
     TagKey<Block> RODS = createBlockTag("rods");
+
+    TagKey<Block> TERRACOTTA_STAIRS = createBlockTag("terracotta_stairs");
+    TagKey<Block> TERRACOTTA_SLABS = createBlockTag("terracotta_slabs");
+    TagKey<Block> TERRACOTTA_WALLS = createBlockTag("terracotta_walls");
 }

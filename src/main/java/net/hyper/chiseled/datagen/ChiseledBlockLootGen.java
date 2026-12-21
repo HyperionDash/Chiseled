@@ -81,7 +81,7 @@ public class ChiseledBlockLootGen extends FabricBlockLootSubProvider {
         dropSelf(ChiseledBlocks.CRACKED_CUT_DEEPSLATE_BRICKS);
         dropSelf(ChiseledBlocks.CUT_DEEPSLATE_BRICK_STAIRS);
         dropSlab(ChiseledBlocks.CUT_DEEPSLATE_BRICK_SLAB);
-        
+
         dropSelf(ChiseledBlocks.CUT_TUFF_BRICKS);
         dropSelf(ChiseledBlocks.CUT_TUFF_BRICK_STAIRS);
         dropSlab(ChiseledBlocks.CUT_TUFF_BRICK_SLAB);
@@ -106,6 +106,150 @@ public class ChiseledBlockLootGen extends FabricBlockLootSubProvider {
         dropSelf(ChiseledBlocks.MUD_TILE_STAIRS);
         dropSlab(ChiseledBlocks.MUD_TILE_SLAB);
         dropSelf(ChiseledBlocks.MUD_TILE_WALL);
+
+        dropSelf(ChiseledBlocks.SMOOTH_SANDSTONE_WALL);
+        dropSelf(ChiseledBlocks.SMOOTH_SANDSTONE_BRICKS);
+        dropSelf(ChiseledBlocks.SMOOTH_SANDSTONE_BRICK_STAIRS);
+        dropSlab(ChiseledBlocks.SMOOTH_SANDSTONE_BRICK_SLAB);
+        dropSelf(ChiseledBlocks.SMOOTH_SANDSTONE_BRICK_WALL);
+        dropSelf(ChiseledBlocks.CUT_SMOOTH_SANDSTONE_BRICKS);
+        dropSelf(ChiseledBlocks.CUT_SMOOTH_SANDSTONE_BRICK_STAIRS);
+        dropSlab(ChiseledBlocks.CUT_SMOOTH_SANDSTONE_BRICK_SLAB);
+        dropSelf(ChiseledBlocks.SMOOTH_SANDSTONE_TILES);
+        dropSelf(ChiseledBlocks.SMOOTH_SANDSTONE_TILE_STAIRS);
+        dropSlab(ChiseledBlocks.SMOOTH_SANDSTONE_TILE_SLAB);
+        dropSelf(ChiseledBlocks.SMOOTH_SANDSTONE_TILE_WALL);
+
+        dropSelf(ChiseledBlocks.SMOOTH_RED_SANDSTONE_WALL);
+        dropSelf(ChiseledBlocks.SMOOTH_RED_SANDSTONE_BRICKS);
+        dropSelf(ChiseledBlocks.SMOOTH_RED_SANDSTONE_BRICK_STAIRS);
+        dropSlab(ChiseledBlocks.SMOOTH_RED_SANDSTONE_BRICK_SLAB);
+        dropSelf(ChiseledBlocks.SMOOTH_RED_SANDSTONE_BRICK_WALL);
+        dropSelf(ChiseledBlocks.CUT_SMOOTH_RED_SANDSTONE_BRICKS);
+        dropSelf(ChiseledBlocks.CUT_SMOOTH_RED_SANDSTONE_BRICK_STAIRS);
+        dropSlab(ChiseledBlocks.CUT_SMOOTH_RED_SANDSTONE_BRICK_SLAB);
+        dropSelf(ChiseledBlocks.SMOOTH_RED_SANDSTONE_TILES);
+        dropSelf(ChiseledBlocks.SMOOTH_RED_SANDSTONE_TILE_STAIRS);
+        dropSlab(ChiseledBlocks.SMOOTH_RED_SANDSTONE_TILE_SLAB);
+        dropSelf(ChiseledBlocks.SMOOTH_RED_SANDSTONE_TILE_WALL);
+
+        dropSelf(ChiseledBlocks.CUT_CINNABAR_BRICKS);
+        dropSelf(ChiseledBlocks.CUT_CINNABAR_BRICK_STAIRS);
+        dropSlab(ChiseledBlocks.CUT_CINNABAR_BRICK_SLAB);
+        dropSelf(ChiseledBlocks.CINNABAR_TILES);
+        dropSelf(ChiseledBlocks.CINNABAR_TILE_STAIRS);
+        dropSlab(ChiseledBlocks.CINNABAR_TILE_SLAB);
+        dropSelf(ChiseledBlocks.CINNABAR_TILE_WALL);
+
+        dropSelf(ChiseledBlocks.CUT_SULFUR_BRICKS);
+        dropSelf(ChiseledBlocks.CUT_SULFUR_BRICK_STAIRS);
+        dropSlab(ChiseledBlocks.CUT_SULFUR_BRICK_SLAB);
+        dropSelf(ChiseledBlocks.SULFUR_TILES);
+        dropSelf(ChiseledBlocks.SULFUR_TILE_STAIRS);
+        dropSlab(ChiseledBlocks.SULFUR_TILE_SLAB);
+        dropSelf(ChiseledBlocks.SULFUR_TILE_WALL);
+
+        dropSelf(ChiseledBlocks.POLISHED_PACKED_ICE);
+        dropSelf(ChiseledBlocks.POLISHED_PACKED_ICE_STAIRS);
+        dropSlab(ChiseledBlocks.POLISHED_PACKED_ICE_SLAB);
+        dropSelf(ChiseledBlocks.POLISHED_PACKED_ICE_WALL);
+        dropSelf(ChiseledBlocks.CUT_PACKED_ICE_BRICKS);
+        dropSelf(ChiseledBlocks.CUT_PACKED_ICE_BRICK_STAIRS);
+        dropSlab(ChiseledBlocks.CUT_PACKED_ICE_BRICK_SLAB);
+
+        dropSelf(ChiseledBlocks.SNOW_STAIRS);
+        dropSlab(ChiseledBlocks.SNOW_SLAB);
+        dropSelf(ChiseledBlocks.SNOW_WALL);
+        dropSelf(ChiseledBlocks.CUT_SNOW_BRICKS);
+        dropSelf(ChiseledBlocks.CUT_SNOW_BRICK_STAIRS);
+        dropSlab(ChiseledBlocks.CUT_SNOW_BRICK_SLAB);
+        dropSelf(ChiseledBlocks.SNOW_TILES);
+        dropSelf(ChiseledBlocks.SNOW_TILE_STAIRS);
+        dropSlab(ChiseledBlocks.SNOW_TILE_SLAB);
+        dropSelf(ChiseledBlocks.SNOW_TILE_WALL);
+
+        dropSelf(ChiseledBlocks.CUT_POLISHED_CALCITE_BRICKS);
+        dropSelf(ChiseledBlocks.CUT_POLISHED_CALCITE_BRICK_STAIRS);
+        dropSlab(ChiseledBlocks.CUT_POLISHED_CALCITE_BRICK_SLAB);
+
+        dropSelf(ChiseledBlocks.PRISMARINE_BRICK_WALL);
+        dropSelf(ChiseledBlocks.CUT_PRISMARINE_BRICKS);
+        dropSelf(ChiseledBlocks.CUT_PRISMARINE_BRICK_STAIRS);
+        dropSlab(ChiseledBlocks.CUT_PRISMARINE_BRICK_SLAB);
+        dropSelf(ChiseledBlocks.PRISMARINE_TILES);
+        dropSelf(ChiseledBlocks.PRISMARINE_TILE_STAIRS);
+        dropSlab(ChiseledBlocks.PRISMARINE_TILE_SLAB);
+        dropSelf(ChiseledBlocks.PRISMARINE_TILE_WALL);
+
+        dropSelf(ChiseledBlocks.DARK_PRISMARINE_WALL);
+        dropSelf(ChiseledBlocks.DARK_PRISMARINE_BRICKS);
+        dropSelf(ChiseledBlocks.DARK_PRISMARINE_BRICK_STAIRS);
+        dropSlab(ChiseledBlocks.DARK_PRISMARINE_BRICK_SLAB);
+        dropSelf(ChiseledBlocks.DARK_PRISMARINE_BRICK_WALL);
+        dropSelf(ChiseledBlocks.CUT_DARK_PRISMARINE_BRICKS);
+        dropSelf(ChiseledBlocks.CUT_DARK_PRISMARINE_BRICK_STAIRS);
+        dropSlab(ChiseledBlocks.CUT_DARK_PRISMARINE_BRICK_SLAB);
+        dropSelf(ChiseledBlocks.DARK_PRISMARINE_TILES);
+        dropSelf(ChiseledBlocks.DARK_PRISMARINE_TILE_STAIRS);
+        dropSlab(ChiseledBlocks.DARK_PRISMARINE_TILE_SLAB);
+        dropSelf(ChiseledBlocks.DARK_PRISMARINE_TILE_WALL);
+
+        dropSelf(ChiseledBlocks.CRACKED_RED_NETHER_BRICKS);
+        dropSelf(ChiseledBlocks.RED_NETHER_BRICK_FENCE);
+        dropSelf(ChiseledBlocks.CHISELED_RED_NETHER_BRICKS);
+
+        dropSelf(ChiseledBlocks.CUT_POLISHED_BLACKSTONE_BRICKS);
+        dropSelf(ChiseledBlocks.CRACKED_CUT_POLISHED_BLACKSTONE_BRICKS);
+        dropSelf(ChiseledBlocks.CUT_POLISHED_BLACKSTONE_BRICK_STAIRS);
+        dropSlab(ChiseledBlocks.CUT_POLISHED_BLACKSTONE_BRICK_SLAB);
+        dropSelf(ChiseledBlocks.POLISHED_BLACKSTONE_TILES);
+        dropSelf(ChiseledBlocks.CRACKED_POLISHED_BLACKSTONE_TILES);
+        dropSelf(ChiseledBlocks.POLISHED_BLACKSTONE_TILE_STAIRS);
+        dropSlab(ChiseledBlocks.POLISHED_BLACKSTONE_TILE_SLAB);
+        dropSelf(ChiseledBlocks.POLISHED_BLACKSTONE_TILE_WALL);
+
+        dropSelf(ChiseledBlocks.END_STONE_STAIRS);
+        dropSlab(ChiseledBlocks.END_STONE_SLAB);
+        dropSelf(ChiseledBlocks.END_STONE_WALL);
+        dropSelf(ChiseledBlocks.POLISHED_END_STONE);
+        dropSelf(ChiseledBlocks.POLISHED_END_STONE_STAIRS);
+        dropSlab(ChiseledBlocks.POLISHED_END_STONE_SLAB);
+        dropSelf(ChiseledBlocks.POLISHED_END_STONE_WALL);
+        dropSelf(ChiseledBlocks.CRACKED_END_STONE_BRICKS);
+        dropSelf(ChiseledBlocks.CUT_END_STONE_BRICKS);
+        dropSelf(ChiseledBlocks.CRACKED_CUT_END_STONE_BRICKS);
+        dropSelf(ChiseledBlocks.CUT_END_STONE_BRICK_STAIRS);
+        dropSlab(ChiseledBlocks.CUT_END_STONE_BRICK_SLAB);
+        dropSelf(ChiseledBlocks.END_STONE_TILES);
+        dropSelf(ChiseledBlocks.CRACKED_END_STONE_TILES);
+        dropSelf(ChiseledBlocks.END_STONE_TILE_STAIRS);
+        dropSlab(ChiseledBlocks.END_STONE_TILE_SLAB);
+        dropSelf(ChiseledBlocks.END_STONE_TILE_WALL);
+
+        dropSelf(ChiseledBlocks.POLISHED_AMETHYST);
+        dropSelf(ChiseledBlocks.POLISHED_AMETHYST_STAIRS);
+        dropSlab(ChiseledBlocks.POLISHED_AMETHYST_SLAB);
+        dropSelf(ChiseledBlocks.POLISHED_AMETHYST_WALL);
+        dropSelf(ChiseledBlocks.AMETHYST_BRICKS);
+        dropSelf(ChiseledBlocks.AMETHYST_BRICK_STAIRS);
+        dropSlab(ChiseledBlocks.AMETHYST_BRICK_SLAB);
+        dropSelf(ChiseledBlocks.AMETHYST_BRICK_WALL);
+        dropSelf(ChiseledBlocks.CUT_AMETHYST_BRICKS);
+        dropSelf(ChiseledBlocks.CUT_AMETHYST_BRICK_STAIRS);
+        dropSlab(ChiseledBlocks.CUT_AMETHYST_BRICK_SLAB);
+
+        dropSelf(ChiseledBlocks.QUARTZ_WALL);
+        dropSelf(ChiseledBlocks.SMOOTH_QUARTZ_WALL);
+        dropSelf(ChiseledBlocks.QUARTZ_BRICK_STAIRS);
+        dropSlab(ChiseledBlocks.QUARTZ_BRICK_SLAB);
+        dropSelf(ChiseledBlocks.QUARTZ_BRICK_WALL);
+        dropSelf(ChiseledBlocks.CUT_QUARTZ_BRICKS);
+        dropSelf(ChiseledBlocks.CUT_QUARTZ_BRICK_STAIRS);
+        dropSlab(ChiseledBlocks.CUT_QUARTZ_BRICK_SLAB);
+        dropSelf(ChiseledBlocks.QUARTZ_TILES);
+        dropSelf(ChiseledBlocks.QUARTZ_TILE_STAIRS);
+        dropSlab(ChiseledBlocks.QUARTZ_TILE_SLAB);
+        dropSelf(ChiseledBlocks.QUARTZ_TILE_WALL);
 
         dropSelf(ChiseledBlocks.TERRACOTTA_BRICKS);
         dropSelf(ChiseledBlocks.TERRACOTTA_BRICK_STAIRS);

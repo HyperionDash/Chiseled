@@ -100,6 +100,17 @@ public interface ChiseledCreativeModeTabs {
                 output.accept(ChiseledItems.MOSSY_BRICK_SLAB);
                 output.accept(ChiseledItems.MOSSY_BRICK_WALL);
 
+                output.accept(ChiseledItems.PACKED_MUD_STAIRS);
+                output.accept(ChiseledItems.PACKED_MUD_SLAB);
+                output.accept(ChiseledItems.PACKED_MUD_WALL);
+                output.accept(ChiseledItems.CUT_MUD_BRICKS);
+                output.accept(ChiseledItems.CUT_MUD_BRICK_STAIRS);
+                output.accept(ChiseledItems.CUT_MUD_BRICK_SLAB);
+                output.accept(ChiseledItems.MUD_TILES);
+                output.accept(ChiseledItems.MUD_TILE_STAIRS);
+                output.accept(ChiseledItems.MUD_TILE_SLAB);
+                output.accept(ChiseledItems.MUD_TILE_WALL);
+
                 output.accept(ChiseledItems.TERRACOTTA_STAIRS);
                 acceptColoredItems(output, ChiseledItems.DYED_TERRACOTTA_STAIRS);
                 output.accept(ChiseledItems.TERRACOTTA_SLAB);
@@ -205,7 +216,8 @@ public interface ChiseledCreativeModeTabs {
                     ChiseledItems.CUT_TUFF_BRICK_SLAB);
 
             output.insertAfter(Items.BRICKS, ChiseledItems.CRACKED_BRICKS);
-            output.insertAfter(Items.BRICK_WALL, ChiseledItems.WEATHERED_BRICKS,
+            output.insertAfter(Items.BRICK_WALL,
+                    ChiseledItems.WEATHERED_BRICKS,
                     ChiseledItems.WEATHERED_BRICK_STAIRS,
                     ChiseledItems.WEATHERED_BRICK_SLAB,
                     ChiseledItems.WEATHERED_BRICK_WALL,
@@ -213,6 +225,19 @@ public interface ChiseledCreativeModeTabs {
                     ChiseledItems.MOSSY_BRICK_STAIRS,
                     ChiseledItems.MOSSY_BRICK_SLAB,
                     ChiseledItems.MOSSY_BRICK_WALL);
+
+            output.insertAfter(Items.PACKED_MUD,
+                    ChiseledItems.PACKED_MUD_STAIRS,
+                    ChiseledItems.PACKED_MUD_SLAB,
+                    ChiseledItems.PACKED_MUD_WALL);
+            output.insertAfter(Items.MUD_BRICK_WALL,
+                    ChiseledItems.CUT_MUD_BRICKS,
+                    ChiseledItems.CUT_MUD_BRICK_STAIRS,
+                    ChiseledItems.CUT_MUD_BRICK_SLAB,
+                    ChiseledItems.MUD_TILES,
+                    ChiseledItems.MUD_TILE_STAIRS,
+                    ChiseledItems.MUD_TILE_SLAB,
+                    ChiseledItems.MUD_TILE_WALL);
         });
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.COLORED_BLOCKS).register(output -> {
             output.insertAfter(Items.DYED_TERRACOTTA.pink(), ChiseledItems.TERRACOTTA_STAIRS);

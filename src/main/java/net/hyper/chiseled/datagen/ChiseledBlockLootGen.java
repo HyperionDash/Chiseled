@@ -96,6 +96,17 @@ public class ChiseledBlockLootGen extends FabricBlockLootSubProvider {
         dropSlab(ChiseledBlocks.MOSSY_BRICK_SLAB);
         dropSelf(ChiseledBlocks.MOSSY_BRICK_WALL);
 
+        dropSelf(ChiseledBlocks.PACKED_MUD_STAIRS);
+        dropSlab(ChiseledBlocks.PACKED_MUD_SLAB);
+        dropSelf(ChiseledBlocks.PACKED_MUD_WALL);
+        dropSelf(ChiseledBlocks.CUT_MUD_BRICKS);
+        dropSelf(ChiseledBlocks.CUT_MUD_BRICK_STAIRS);
+        dropSlab(ChiseledBlocks.CUT_MUD_BRICK_SLAB);
+        dropSelf(ChiseledBlocks.MUD_TILES);
+        dropSelf(ChiseledBlocks.MUD_TILE_STAIRS);
+        dropSlab(ChiseledBlocks.MUD_TILE_SLAB);
+        dropSelf(ChiseledBlocks.MUD_TILE_WALL);
+
         dropSelf(ChiseledBlocks.TERRACOTTA_BRICKS);
         dropSelf(ChiseledBlocks.TERRACOTTA_BRICK_STAIRS);
         dropSlab(ChiseledBlocks.TERRACOTTA_BRICK_SLAB);

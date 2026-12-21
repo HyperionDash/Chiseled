@@ -2,11 +2,7 @@ package net.hyper.chiseled.datagen.tag;
 
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagsProvider;
-import net.hyper.chiseled.reference.ChiseledBlockItemIds;
 import net.minecraft.core.HolderLookup;
-import net.minecraft.tags.BlockItemTags;
-import net.minecraft.tags.ItemTags;
-import net.minecraft.world.item.DyeColor;
 import org.jspecify.annotations.NonNull;
 
 import java.util.concurrent.CompletableFuture;
@@ -18,7 +14,7 @@ public class ChiseledItemTagGen extends FabricTagsProvider.ItemTagsProvider {
 
     @Override
     protected void addTags(HolderLookup.@NonNull Provider registries) {
-        builder(BlockItemTags.STAIRS.item())
+        /*builder(BlockItemTags.STAIRS.item())
                 .add(ChiseledBlockItemIds.POLISHED_STONE_STAIRS)
                 .add(ChiseledBlockItemIds.CUT_STONE_BRICK_STAIRS)
                 .add(ChiseledBlockItemIds.MOSSY_CUT_STONE_BRICK_STAIRS)
@@ -118,6 +114,6 @@ public class ChiseledItemTagGen extends FabricTagsProvider.ItemTagsProvider {
 
             builder(ItemTags.SULFUR_CUBE_ARCHETYPE_SLOW_BOUNCY)
                     .add(ChiseledBlockItemIds.DYED_TERRACOTTA_BRICKS.pick(dyeColor));
-        }
+        }*/
     }
 }

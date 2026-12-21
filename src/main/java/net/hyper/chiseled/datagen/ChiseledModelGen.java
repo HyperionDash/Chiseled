@@ -52,6 +52,10 @@ public class ChiseledModelGen extends FabricModelProvider {
         blockModelGenerators.family(ChiseledBlocks.WEATHERED_BRICKS).stairs(ChiseledBlocks.WEATHERED_BRICK_STAIRS).slab(ChiseledBlocks.WEATHERED_BRICK_SLAB).wall(ChiseledBlocks.WEATHERED_BRICK_WALL);
         blockModelGenerators.family(ChiseledBlocks.MOSSY_BRICKS).stairs(ChiseledBlocks.MOSSY_BRICK_STAIRS).slab(ChiseledBlocks.MOSSY_BRICK_SLAB).wall(ChiseledBlocks.MOSSY_BRICK_WALL);
 
+        createStandaloneStairs(ChiseledBlocks.PACKED_MUD_STAIRS, Blocks.PACKED_MUD, blockModelGenerators);
+        createStandaloneSlab(ChiseledBlocks.PACKED_MUD_SLAB, Blocks.PACKED_MUD, blockModelGenerators);
+        createStandaloneWall(ChiseledBlocks.PACKED_MUD_WALL, Blocks.PACKED_MUD, blockModelGenerators);
+
         blockModelGenerators.family(TERRACOTTA_BRICKS).stairs(TERRACOTTA_BRICK_STAIRS).slab(TERRACOTTA_BRICK_SLAB).wall(TERRACOTTA_BRICK_WALL);
         createStandaloneStairs(TERRACOTTA_STAIRS, Blocks.TERRACOTTA, blockModelGenerators);
         createStandaloneSlab(TERRACOTTA_SLAB, Blocks.TERRACOTTA, blockModelGenerators);

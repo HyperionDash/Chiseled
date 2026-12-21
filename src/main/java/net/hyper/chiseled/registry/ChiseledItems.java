@@ -6,7 +6,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.ColorCollection;
 
-import static net.hyper.silliestlib.utils.SilliestLibRegUtils.regBlockItem;
+import static net.hyper.silliestlib.utils.SilliestLibRegUtils.*;
 
 public interface ChiseledItems {
     Item STONE_WALL = regBlockItem(ChiseledBlockItemIds.STONE_WALL, ChiseledBlocks.STONE_WALL);
@@ -88,6 +88,17 @@ public interface ChiseledItems {
     Item MOSSY_BRICK_STAIRS = regBlockItem(ChiseledBlockItemIds.MOSSY_BRICK_STAIRS, ChiseledBlocks.MOSSY_BRICK_STAIRS);
     Item MOSSY_BRICK_SLAB = regBlockItem(ChiseledBlockItemIds.MOSSY_BRICK_SLAB, ChiseledBlocks.MOSSY_BRICK_SLAB);
     Item MOSSY_BRICK_WALL = regBlockItem(ChiseledBlockItemIds.MOSSY_BRICK_WALL, ChiseledBlocks.MOSSY_BRICK_WALL);
+
+    Item PACKED_MUD_STAIRS = regBlockItem(ChiseledBlockItemIds.PACKED_MUD_STAIRS, ChiseledBlocks.PACKED_MUD_STAIRS);
+    Item PACKED_MUD_SLAB = regBlockItem(ChiseledBlockItemIds.PACKED_MUD_SLAB, ChiseledBlocks.PACKED_MUD_SLAB);
+    Item PACKED_MUD_WALL = regBlockItem(ChiseledBlockItemIds.PACKED_MUD_WALL, ChiseledBlocks.PACKED_MUD_WALL);
+    Item CUT_MUD_BRICKS = regBlockItem(ChiseledBlockItemIds.CUT_MUD_BRICKS, ChiseledBlocks.CUT_MUD_BRICKS);
+    Item CUT_MUD_BRICK_STAIRS = regBlockItem(ChiseledBlockItemIds.CUT_MUD_BRICK_STAIRS, ChiseledBlocks.CUT_MUD_BRICK_STAIRS);
+    Item CUT_MUD_BRICK_SLAB = regBlockItem(ChiseledBlockItemIds.CUT_MUD_BRICK_SLAB, ChiseledBlocks.CUT_MUD_BRICK_SLAB);
+    Item MUD_TILES = regBlockItem(ChiseledBlockItemIds.MUD_TILES, ChiseledBlocks.MUD_TILES);
+    Item MUD_TILE_STAIRS = regBlockItem(ChiseledBlockItemIds.MUD_TILE_STAIRS, ChiseledBlocks.MUD_TILE_STAIRS);
+    Item MUD_TILE_SLAB = regBlockItem(ChiseledBlockItemIds.MUD_TILE_SLAB, ChiseledBlocks.MUD_TILE_SLAB);
+    Item MUD_TILE_WALL = regBlockItem(ChiseledBlockItemIds.MUD_TILE_WALL, ChiseledBlocks.MUD_TILE_WALL);
 
     Item TERRACOTTA_BRICKS = regBlockItem(ChiseledBlockItemIds.TERRACOTTA_BRICKS, ChiseledBlocks.TERRACOTTA_BRICKS);
     Item TERRACOTTA_BRICK_STAIRS = regBlockItem(ChiseledBlockItemIds.TERRACOTTA_BRICK_STAIRS, ChiseledBlocks.TERRACOTTA_BRICK_STAIRS);

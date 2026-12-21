@@ -147,6 +147,17 @@ public class ChiseledRecipeGen extends FabricRecipeProvider {
                 slabRecipes(ChiseledItems.MOSSY_BRICK_SLAB, ChiseledItems.MOSSY_BRICKS, ChiseledItems.MOSSY_BRICKS);
                 wallRecipes(ChiseledItems.MOSSY_BRICK_WALL, ChiseledItems.MOSSY_BRICKS, ChiseledItems.MOSSY_BRICKS);
 
+                stairRecipes(ChiseledItems.PACKED_MUD_STAIRS, Items.PACKED_MUD);
+                slabRecipes(ChiseledItems.PACKED_MUD_SLAB, Items.PACKED_MUD);
+                wallRecipes(ChiseledItems.PACKED_MUD_WALL, Items.PACKED_MUD);
+                cutBrickRecipes(ChiseledItems.CUT_MUD_BRICKS, ChiseledItems.PACKED_MUD_SLAB);
+                stairRecipes(ChiseledItems.CUT_MUD_BRICK_STAIRS, ChiseledItems.CUT_MUD_BRICKS, ChiseledItems.CUT_MUD_BRICKS);
+                slabRecipes(ChiseledItems.CUT_MUD_BRICK_SLAB, ChiseledItems.CUT_MUD_BRICKS, ChiseledItems.CUT_MUD_BRICKS);
+                brickRecipes(ChiseledItems.MUD_TILES, Items.MUD_BRICKS, Items.MUD_BRICKS);
+                stairRecipes(ChiseledItems.MUD_TILE_STAIRS, ChiseledItems.MUD_TILES, Items.MUD_BRICKS, ChiseledItems.MUD_TILES);
+                slabRecipes(ChiseledItems.MUD_TILE_SLAB, ChiseledItems.MUD_TILES, Items.MUD_BRICKS, ChiseledItems.MUD_TILES);
+                wallRecipes(ChiseledItems.MUD_TILE_WALL, ChiseledItems.MUD_TILES, Items.MUD_BRICKS, ChiseledItems.MUD_TILES);
+
                 brickRecipes(ChiseledItems.TERRACOTTA_BRICKS, Items.TERRACOTTA, Items.TERRACOTTA);
                 stairRecipes(ChiseledItems.TERRACOTTA_BRICK_STAIRS, ChiseledItems.TERRACOTTA_BRICKS, Items.TERRACOTTA, ChiseledItems.TERRACOTTA_BRICKS);
                 slabRecipes(ChiseledItems.TERRACOTTA_BRICK_SLAB, ChiseledItems.TERRACOTTA_BRICKS, Items.TERRACOTTA, ChiseledItems.TERRACOTTA_BRICKS);

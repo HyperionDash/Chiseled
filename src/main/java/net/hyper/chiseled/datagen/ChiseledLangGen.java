@@ -121,6 +121,17 @@ public class ChiseledLangGen extends FabricLanguageProvider {
         addSimpleTranslation(ChiseledBlocks.MOSSY_BRICK_SLAB);
         addSimpleTranslation(ChiseledBlocks.MOSSY_BRICK_WALL);
 
+        addSimpleTranslation(ChiseledBlocks.PACKED_MUD_STAIRS);
+        addSimpleTranslation(ChiseledBlocks.PACKED_MUD_SLAB);
+        addSimpleTranslation(ChiseledBlocks.PACKED_MUD_WALL);
+        addSimpleTranslation(ChiseledBlocks.CUT_MUD_BRICKS);
+        addSimpleTranslation(ChiseledBlocks.CUT_MUD_BRICK_STAIRS);
+        addSimpleTranslation(ChiseledBlocks.CUT_MUD_BRICK_SLAB);
+        addSimpleTranslation(ChiseledBlocks.MUD_TILES);
+        addSimpleTranslation(ChiseledBlocks.MUD_TILE_STAIRS);
+        addSimpleTranslation(ChiseledBlocks.MUD_TILE_SLAB);
+        addSimpleTranslation(ChiseledBlocks.MUD_TILE_WALL);
+
         addSimpleTranslation(ChiseledBlocks.TERRACOTTA_STAIRS);
         addSimpleTranslation(ChiseledBlocks.TERRACOTTA_SLAB);
         addSimpleTranslation(ChiseledBlocks.TERRACOTTA_WALL);

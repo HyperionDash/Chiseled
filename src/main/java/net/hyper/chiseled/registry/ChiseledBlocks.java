@@ -8,7 +8,6 @@ import net.minecraft.world.level.block.ColorCollection;
 
 import static net.hyper.silliestlib.utils.SilliestLibRegUtils.*;
 
-@SuppressWarnings("SameParameterValue")
 public interface ChiseledBlocks {
     Block STONE_WALL = regWallBlock(ChiseledBlockItemIds.STONE_WALL, Blocks.STONE);
     Block POLISHED_STONE = regBlock(ChiseledBlockItemIds.POLISHED_STONE, Blocks.STONE_BRICKS);
@@ -89,6 +88,17 @@ public interface ChiseledBlocks {
     Block MOSSY_BRICK_STAIRS = regStairBlock(ChiseledBlockItemIds.MOSSY_BRICK_STAIRS, MOSSY_BRICKS);
     Block MOSSY_BRICK_SLAB = regSlabBlock(ChiseledBlockItemIds.MOSSY_BRICK_SLAB, Blocks.BRICK_SLAB);
     Block MOSSY_BRICK_WALL = regWallBlock(ChiseledBlockItemIds.MOSSY_BRICK_WALL, Blocks.BRICK_WALL);
+
+    Block PACKED_MUD_STAIRS = regStairBlock(ChiseledBlockItemIds.PACKED_MUD_STAIRS, Blocks.PACKED_MUD);
+    Block PACKED_MUD_SLAB = regSlabBlock(ChiseledBlockItemIds.PACKED_MUD_SLAB, Blocks.PACKED_MUD);
+    Block PACKED_MUD_WALL = regWallBlock(ChiseledBlockItemIds.PACKED_MUD_WALL, Blocks.PACKED_MUD);
+    Block CUT_MUD_BRICKS = regBlock(ChiseledBlockItemIds.CUT_MUD_BRICKS, Blocks.MUD_BRICKS);
+    Block CUT_MUD_BRICK_STAIRS = regStairBlock(ChiseledBlockItemIds.CUT_MUD_BRICK_STAIRS, CUT_MUD_BRICKS);
+    Block CUT_MUD_BRICK_SLAB = regSlabBlock(ChiseledBlockItemIds.CUT_MUD_BRICK_SLAB, Blocks.MUD_BRICK_SLAB);
+    Block MUD_TILES = regBlock(ChiseledBlockItemIds.MUD_TILES, Blocks.MUD_BRICKS);
+    Block MUD_TILE_STAIRS = regStairBlock(ChiseledBlockItemIds.MUD_TILE_STAIRS, MUD_TILES);
+    Block MUD_TILE_SLAB = regSlabBlock(ChiseledBlockItemIds.MUD_TILE_SLAB, Blocks.MUD_BRICK_SLAB);
+    Block MUD_TILE_WALL = regWallBlock(ChiseledBlockItemIds.MUD_TILE_WALL, Blocks.MUD_BRICK_WALL);
     
     Block TERRACOTTA_BRICKS = regBlock(ChiseledBlockItemIds.TERRACOTTA_BRICKS, Blocks.TERRACOTTA);
     Block TERRACOTTA_BRICK_STAIRS = regStairBlock(ChiseledBlockItemIds.TERRACOTTA_BRICK_STAIRS, TERRACOTTA_BRICKS);

@@ -221,6 +221,7 @@ public class ChiseledBlockTagGen extends FabricTagsProvider.BlockTagsProvider {
                 .add(ChiseledBlockItemIds.CUT_QUARTZ_BRICK_SLAB)
                 .add(ChiseledBlockItemIds.QUARTZ_TILES)
                 .add(ChiseledBlockItemIds.QUARTZ_TILE_STAIRS)
+                .add(ChiseledBlockItemIds.NETHERITE_STAIRS)
                 .add(ChiseledBlockItemIds.TERRACOTTA_BRICKS)
                 .add(ChiseledBlockItemIds.TERRACOTTA_BRICK_STAIRS)
                 .add(ChiseledBlockItemIds.TERRACOTTA_BRICK_SLAB)
@@ -239,6 +240,8 @@ public class ChiseledBlockTagGen extends FabricTagsProvider.BlockTagsProvider {
                 .add(ChiseledBlockItemIds.SNOW_TILE_STAIRS)
                 .add(ChiseledBlockItemIds.SNOW_TILE_SLAB)
                 .add(ChiseledBlockItemIds.SNOW_TILE_WALL);
+        builder(BlockTags.NEEDS_DIAMOND_TOOL)
+                .add(ChiseledBlockItemIds.NETHERITE_STAIRS);
 
         builder(BlockTags.STAIRS)
                 .add(ChiseledBlockItemIds.POLISHED_STONE_STAIRS)
@@ -295,6 +298,7 @@ public class ChiseledBlockTagGen extends FabricTagsProvider.BlockTagsProvider {
                 .add(ChiseledBlockItemIds.QUARTZ_BRICK_STAIRS)
                 .add(ChiseledBlockItemIds.CUT_QUARTZ_BRICK_STAIRS)
                 .add(ChiseledBlockItemIds.QUARTZ_TILE_STAIRS)
+                .add(ChiseledBlockItemIds.NETHERITE_STAIRS)
                 .add(ChiseledBlockItemIds.TERRACOTTA_BRICK_STAIRS)
                 .add(ChiseledBlockItemIds.TERRACOTTA_STAIRS);
         builder(BlockTags.SLABS)

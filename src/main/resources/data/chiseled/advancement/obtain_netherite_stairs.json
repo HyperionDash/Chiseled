@@ -1,0 +1,33 @@
+{
+  "parent": "minecraft:nether/obtain_ancient_debris",
+  "criteria": {
+    "netherite_stairs": {
+      "conditions": {
+        "items": [
+          {
+            "items": "chiseled:netherite_stairs"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.chiseled.obtain_netherite_stairs.description"
+    },
+    "icon": {
+      "id": "chiseled:netherite_stairs"
+    },
+    "title": {
+      "translate": "advancements.chiseled.obtain_netherite_stairs.title"
+    },
+    "frame": "challenge",
+    "hidden": true
+  },
+  "requirements": [
+    [
+      "netherite_stairs"
+    ]
+  ]
+}

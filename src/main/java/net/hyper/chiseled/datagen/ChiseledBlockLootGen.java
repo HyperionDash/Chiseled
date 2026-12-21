@@ -252,6 +252,8 @@ public class ChiseledBlockLootGen extends FabricBlockLootSubProvider {
         dropSlab(ChiseledBlocks.QUARTZ_TILE_SLAB);
         dropSelf(ChiseledBlocks.QUARTZ_TILE_WALL);
 
+        dropSelf(ChiseledBlocks.NETHERITE_STAIRS);
+
         dropSelf(ChiseledBlocks.TERRACOTTA_BRICKS);
         dropSelf(ChiseledBlocks.TERRACOTTA_BRICK_STAIRS);
         dropSlab(ChiseledBlocks.TERRACOTTA_BRICK_SLAB);

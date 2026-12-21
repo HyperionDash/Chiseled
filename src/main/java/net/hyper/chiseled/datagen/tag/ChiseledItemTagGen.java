@@ -75,6 +75,7 @@ public class ChiseledItemTagGen extends FabricTagsProvider.ItemTagsProvider {
                 .add(ChiseledBlockItemIds.QUARTZ_BRICK_STAIRS)
                 .add(ChiseledBlockItemIds.CUT_QUARTZ_BRICK_STAIRS)
                 .add(ChiseledBlockItemIds.QUARTZ_TILE_STAIRS)
+                .add(ChiseledBlockItemIds.NETHERITE_STAIRS)
                 .add(ChiseledBlockItemIds.TERRACOTTA_BRICK_STAIRS)
                 .add(ChiseledBlockItemIds.TERRACOTTA_STAIRS);
         builder(BlockItemTags.SLABS)

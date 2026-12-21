@@ -243,6 +243,8 @@ public interface ChiseledBlocks {
     Block QUARTZ_TILE_SLAB = regSlabBlock(ChiseledBlockItemIds.QUARTZ_TILE_SLAB, Blocks.QUARTZ_BRICKS);
     Block QUARTZ_TILE_WALL = regWallBlock(ChiseledBlockItemIds.QUARTZ_TILE_WALL, Blocks.QUARTZ_BRICKS);
 
+    Block NETHERITE_STAIRS = regStairBlock(ChiseledBlockItemIds.NETHERITE_STAIRS, Blocks.NETHERITE_BLOCK);
+
     Block TERRACOTTA_BRICKS = regBlock(ChiseledBlockItemIds.TERRACOTTA_BRICKS, Blocks.TERRACOTTA);
     Block TERRACOTTA_BRICK_STAIRS = regStairBlock(ChiseledBlockItemIds.TERRACOTTA_BRICK_STAIRS, TERRACOTTA_BRICKS);
     Block TERRACOTTA_BRICK_SLAB = regSlabBlock(ChiseledBlockItemIds.TERRACOTTA_BRICK_SLAB, Blocks.TERRACOTTA);

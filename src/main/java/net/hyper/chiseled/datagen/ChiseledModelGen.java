@@ -132,6 +132,8 @@ public class ChiseledModelGen extends FabricModelProvider {
         blockModelGenerators.family(AMETHYST_BRICKS).stairs(AMETHYST_BRICK_STAIRS).slab(AMETHYST_BRICK_SLAB).wall(AMETHYST_BRICK_WALL);
         blockModelGenerators.family(CUT_AMETHYST_BRICKS).stairs(CUT_AMETHYST_BRICK_STAIRS).slab(CUT_AMETHYST_BRICK_SLAB);
 
+        createStandaloneStairs(NETHERITE_STAIRS, Blocks.NETHERITE_BLOCK, blockModelGenerators);
+
         blockModelGenerators.family(TERRACOTTA_BRICKS).stairs(TERRACOTTA_BRICK_STAIRS).slab(TERRACOTTA_BRICK_SLAB).wall(TERRACOTTA_BRICK_WALL);
         createStandaloneStairs(TERRACOTTA_STAIRS, Blocks.TERRACOTTA, blockModelGenerators);
         createStandaloneSlab(TERRACOTTA_SLAB, Blocks.TERRACOTTA, blockModelGenerators);

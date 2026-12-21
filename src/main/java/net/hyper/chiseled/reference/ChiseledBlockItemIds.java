@@ -242,6 +242,8 @@ public interface ChiseledBlockItemIds {
     BlockItemId QUARTZ_TILE_SLAB = createBlockItemId("quartz_tile_slab");
     BlockItemId QUARTZ_TILE_WALL = createBlockItemId("quartz_tile_wall");
 
+    BlockItemId NETHERITE_STAIRS = createBlockItemId("netherite_stairs");
+
     BlockItemId TERRACOTTA_BRICKS = createBlockItemId("terracotta_bricks");
     BlockItemId TERRACOTTA_BRICK_STAIRS = createBlockItemId("terracotta_brick_stairs");
     BlockItemId TERRACOTTA_BRICK_SLAB = createBlockItemId("terracotta_brick_slab");

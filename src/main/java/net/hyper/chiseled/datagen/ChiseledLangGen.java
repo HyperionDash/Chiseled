@@ -24,6 +24,10 @@ public class ChiseledLangGen extends FabricLanguageProvider {
     public void generateTranslations(HolderLookup.@NonNull Provider registryLookup, TranslationBuilder translationBuilder) {
         ChiseledLangGen.translationBuilder = translationBuilder;
         translationBuilder.addCreativeModeTab(ChiseledCreativeModeTabs.CHISELED_KEY, "Chiseled");
+
+        translationBuilder.add("advancements.chiseled.obtain_netherite_stairs.title", "The Swaggiest Stairs Ever");
+        translationBuilder.add("advancements.chiseled.obtain_netherite_stairs.description", "Obtain Netherite Stairs");
+
         translationBuilder.add("chiseled.midnightconfig.title", "Chiseled");
         translationBuilder.add("chiseled.midnightconfig.crackableBlocks", "Crackable Blocks");
         translationBuilder.add("chiseled.midnightconfig.crackableBlocks.tooltip", "§cRequires Reload.");
@@ -275,6 +279,8 @@ public class ChiseledLangGen extends FabricLanguageProvider {
         addSimpleTranslation(ChiseledBlocks.QUARTZ_TILE_STAIRS);
         addSimpleTranslation(ChiseledBlocks.QUARTZ_TILE_SLAB);
         addSimpleTranslation(ChiseledBlocks.QUARTZ_TILE_WALL);
+
+        addSimpleTranslation(ChiseledBlocks.NETHERITE_STAIRS);
 
         addSimpleTranslation(ChiseledBlocks.TERRACOTTA_STAIRS);
         addSimpleTranslation(ChiseledBlocks.TERRACOTTA_SLAB);

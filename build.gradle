@@ -39,6 +39,7 @@ dependencies {
 	implementation "maven.modrinth:silliestlib:${project.silliestlib_version}"
 	runtimeOnly "maven.modrinth:jei:${project.jei_version}"
 	runtimeOnly "maven.modrinth:mezzconfig:${project.mezzconfig_version}"
+	runtimeOnly "maven.modrinth:polymorph_plus:${project.polymorph_version}"
 
 	//config
 	implementation "eu.midnightdust:midnightlib:${project.midnightlib_version}"

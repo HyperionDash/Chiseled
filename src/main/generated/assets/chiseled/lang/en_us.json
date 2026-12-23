@@ -366,5 +366,18 @@
   "chiseled.midnightconfig.improvedSignConnections": "§7→ Improved Sign Connections",
   "chiseled.midnightconfig.improvedWallConnections": "§7→ Improved Wall Connections",
   "chiseled.midnightconfig.title": "Chiseled",
-  "itemGroup.chiseled.chiseled": "Chiseled"
+  "dataPack.chiseled.recipe_fixes.description": "Fixes recipe conflicts between Vanilla and Chiseled",
+  "dataPack.chiseled.sandstone_fixes.description": "Fixes sandstone walls and slabs",
+  "itemGroup.chiseled.chiseled": "Chiseled",
+  "tag.block.chiseled.bars": "Bars",
+  "tag.block.chiseled.chains": "Chains",
+  "tag.block.chiseled.fences": "Fences",
+  "tag.block.chiseled.rods": "Rods",
+  "tag.block.chiseled.terracotta_slabs": "Terracotta Slabs",
+  "tag.block.chiseled.terracotta_stairs": "Terracotta Stairs",
+  "tag.block.chiseled.terracotta_walls": "Terracotta Walls",
+  "tag.block.chiseled.walls": "Walls",
+  "tag.item.chiseled.terracotta_slabs": "Terracotta Slabs",
+  "tag.item.chiseled.terracotta_stairs": "Terracotta Stairs",
+  "tag.item.chiseled.terracotta_walls": "Terracotta Walls"
 }

@@ -2,6 +2,9 @@ package net.hyper.chiseled;
 
 import eu.midnightdust.lib.config.MidnightConfig;
 import net.fabricmc.api.ModInitializer;
+import net.fabricmc.fabric.api.resource.v1.ResourceLoader;
+import net.fabricmc.fabric.api.resource.v1.pack.PackActivationType;
+import net.fabricmc.loader.api.FabricLoader;
 import net.hyper.chiseled.registry.*;
 import net.hyper.silliestlib.SilliestLib;
 import net.minecraft.resources.Identifier;
@@ -24,5 +27,11 @@ public class Chiseled implements ModInitializer {
 		ChiseledItems.init();
 		ChiseledCreativeModeTabs.init();
 		ChiseledBlockTransformers.init();
+
+		regBuiltInPack("sandstone_fixes", PackActivationType.DEFAULT_ENABLED);
+		regBuiltInPack("recipe_fixes", PackActivationType.ALWAYS_ENABLED);
+	}
+	private void regBuiltInPack(String id, PackActivationType packActivationType) {
+		FabricLoader.getInstance().getModContainer(MOD_ID).ifPresent(modContainer -> ResourceLoader.registerBuiltinPack(id(id), modContainer, packActivationType));
 	}
 }

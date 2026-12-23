@@ -25,8 +25,23 @@ public class ChiseledLangGen extends FabricLanguageProvider {
         ChiseledLangGen.translationBuilder = translationBuilder;
         translationBuilder.addCreativeModeTab(ChiseledCreativeModeTabs.CHISELED_KEY, "Chiseled");
 
+        translationBuilder.add("dataPack.chiseled.sandstone_fixes.description", "Fixes sandstone walls and slabs");
+        translationBuilder.add("dataPack.chiseled.recipe_fixes.description", "Fixes recipe conflicts between Vanilla and Chiseled");
+
         translationBuilder.add("advancements.chiseled.obtain_netherite_stairs.title", "The Swaggiest Stairs Ever");
         translationBuilder.add("advancements.chiseled.obtain_netherite_stairs.description", "Obtain Netherite Stairs");
+
+        translationBuilder.add("tag.item.chiseled.terracotta_stairs", "Terracotta Stairs");
+        translationBuilder.add("tag.item.chiseled.terracotta_slabs", "Terracotta Slabs");
+        translationBuilder.add("tag.item.chiseled.terracotta_walls", "Terracotta Walls");
+        translationBuilder.add("tag.block.chiseled.terracotta_stairs", "Terracotta Stairs");
+        translationBuilder.add("tag.block.chiseled.terracotta_slabs", "Terracotta Slabs");
+        translationBuilder.add("tag.block.chiseled.terracotta_walls", "Terracotta Walls");
+        translationBuilder.add("tag.block.chiseled.bars", "Bars");
+        translationBuilder.add("tag.block.chiseled.fences", "Fences");
+        translationBuilder.add("tag.block.chiseled.walls", "Walls");
+        translationBuilder.add("tag.block.chiseled.chains", "Chains");
+        translationBuilder.add("tag.block.chiseled.rods", "Rods");
 
         translationBuilder.add("chiseled.midnightconfig.title", "Chiseled");
         translationBuilder.add("chiseled.midnightconfig.crackableBlocks", "Crackable Blocks");
@@ -301,9 +316,9 @@ public class ChiseledLangGen extends FabricLanguageProvider {
         }
     }
     private static void addSimpleTranslation(Block block) {
-        translationBuilder.add(block, convertIdToName(SilliestLibRegUtils.getItemName(block)));
+        translationBuilder.add(block, convertToTranslatedName(SilliestLibRegUtils.getItemName(block)));
     }
-    private static String convertIdToName(String input) {
+    private static String convertToTranslatedName(String input) {
         return Arrays.stream(input.trim().split("_")).filter(word -> !word.isEmpty()).map(word -> Character.toUpperCase(word.charAt(0)) + word.substring(1)).collect(Collectors.joining(" "));
     }
 }

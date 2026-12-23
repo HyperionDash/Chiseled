@@ -1,0 +1,9 @@
+{
+  "pack": {
+    "description": {
+      "translate": "dataPack.chiseled.recipe_fixes.description"
+    },
+    "max_format": 999,
+    "min_format": 82
+  }
+}

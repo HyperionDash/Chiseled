@@ -244,7 +244,7 @@ public interface ChiseledItems {
     Item QUARTZ_TILE_SLAB = regBlockItem(ChiseledBlockItemIds.QUARTZ_TILE_SLAB, ChiseledBlocks.QUARTZ_TILE_SLAB);
     Item QUARTZ_TILE_WALL = regBlockItem(ChiseledBlockItemIds.QUARTZ_TILE_WALL, ChiseledBlocks.QUARTZ_TILE_WALL);
 
-    Item NETHERITE_STAIRS = regBlockItem(ChiseledBlockItemIds.NETHERITE_STAIRS, ChiseledBlocks.NETHERITE_STAIRS);
+    Item NETHERITE_STAIRS = regBlockItem(ChiseledBlockItemIds.NETHERITE_STAIRS, ChiseledBlocks.NETHERITE_STAIRS, new Item.Properties().fireResistant());
 
     Item TERRACOTTA_BRICKS = regBlockItem(ChiseledBlockItemIds.TERRACOTTA_BRICKS, ChiseledBlocks.TERRACOTTA_BRICKS);
     Item TERRACOTTA_BRICK_STAIRS = regBlockItem(ChiseledBlockItemIds.TERRACOTTA_BRICK_STAIRS, ChiseledBlocks.TERRACOTTA_BRICK_STAIRS);

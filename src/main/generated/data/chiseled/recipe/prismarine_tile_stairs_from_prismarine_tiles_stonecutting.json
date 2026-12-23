@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "chiseled:prismarine_tiles",
+  "result": {
+    "id": "chiseled:prismarine_tile_stairs"
+  }
+}

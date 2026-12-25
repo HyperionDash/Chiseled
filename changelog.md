@@ -1,0 +1,43 @@
+# Chiseled 2.0a+26.4
+- Misc
+  - updated to 26.4.x
+  - retextured most of the blocks in the mod
+  - removed vanilla blocks from the chiseled creative tab
+  - tiles have been renamed to cut bricks
+  - small bricks have been renamed to tiles
+  - added built-in resource pack to fix sandstone slabs and walls
+  - vanilla recipes overrides are now a built-in datapack
+  - made it so you can crack bricks and some misc blocks with a pickaxe (configurable)
+  - made walls, fences, bars and other blocks have improved connections with each other (configurable)
+- Removals
+  - mossy polished stone
+  - chiseled stone variants
+  - all mixed tiles
+  - cracked and chiseled granite, diorite and andesite blocks
+  - mossy mud blocks
+  - cracked sandstone blocks
+  - polished prismarine
+  - basalt shape blocks
+  - all gilded blackstone blocks
+  - chiseled end stone bricks
+  - amethyst shape blocks
+  - all framed glass blocks
+  - concrete stairs and slabs, calcite shape blocks (these were added to vanilla as of 26.4.x)
+- Additions
+  - tiles for granite, diorite and andesite
+  - cut bricks for tuff
+  - cracked bricks
+  - tiles for all sandstone
+  - cut bricks and tiles for cinnabar
+  - cut bricks and tiles for sulfur
+  - polished and cut bricks for packed ice
+  - shape blocks, cut bricks and tiles for snow
+  - cut bricks for calcite
+  - tiles for all prismarine
+  - bricks for dark prismarine
+  - chiseled, fence and cracked red nether bricks
+  - polished, bricks and cut bricks for amethyst
+  - tiles for quartz
+  - terracotta bricks
+
+I may have missed some things in this changelog, overall this was a massive overhaul to the mod, and I never kept track of the changes I made throughout the months of development, I'm just happy that it's finally done :3
